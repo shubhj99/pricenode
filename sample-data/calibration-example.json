@@ -1,0 +1,884 @@
+[
+  {
+    "sku": "CAL",
+    "date": "2026-01-01",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-02",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-03",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-04",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-05",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-06",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-07",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-08",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-09",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-10",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-11",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-12",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-13",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-14",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-15",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-16",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-17",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-18",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-19",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-20",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-21",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-22",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-23",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-24",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-25",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-26",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-27",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-28",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-29",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-30",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-01-31",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-01",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-02",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-03",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-04",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-05",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-06",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-07",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-08",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-09",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-10",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-11",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-12",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-13",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-14",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-15",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-16",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-17",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-18",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-19",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-20",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-21",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-22",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-23",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-24",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-25",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-26",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-27",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-02-28",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-01",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-02",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-03",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-04",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-05",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-06",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-07",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-08",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-09",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-10",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-11",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-12",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-13",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-14",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-15",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-16",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-17",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-18",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-19",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-20",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-21",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-22",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-23",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-24",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-25",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-26",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-27",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-28",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-29",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-30",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-03-31",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-04-01",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-04-02",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-04-03",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-04-04",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-04-05",
+    "units": 240,
+    "price_paise": 10000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-04-06",
+    "units": 208.0282012899474,
+    "price_paise": 11000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-04-07",
+    "units": 335.4101966249684,
+    "price_paise": 8000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  },
+  {
+    "sku": "CAL",
+    "date": "2026-04-08",
+    "units": 281.0913475705226,
+    "price_paise": 9000,
+    "exposure_hours": 24,
+    "stockout": false,
+    "promotion": false
+  }
+]

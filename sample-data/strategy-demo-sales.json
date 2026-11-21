@@ -1,0 +1,8182 @@
+{
+  "provenance": {
+    "synthetic": true,
+    "seed": 42,
+    "days": 30,
+    "start_date": "2026-10-22",
+    "end_date": "2026-11-20",
+    "generator_version": "synthetic-retail-1",
+    "product_source": "fixed-anchor category demo catalog",
+    "grain": "one synthetic product-line observation per SKU per UTC date",
+    "assumptions": [
+      "No real transactions or measured business gains.",
+      "Poisson demand with lognormal noise, occasional demand shocks, assumed price elasticity and annual/weekday factors.",
+      "Stock availability censors sales; replenishment assumes fresh lots, not a single-batch expiry replay.",
+      "Taxes, returns, wastage and operating expenses are not modeled.",
+      "Initial stock is floored to discrete selling units. Zero-opening-stock catalog lines remain unavailable.",
+      "Quarantined and recalled catalog lines generate no sales."
+    ]
+  },
+  "observations": [
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 18,
+      "price_paise": 5510,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 202,
+      "price_paise": 2430,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 30,
+      "price_paise": 4750,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 50,
+      "price_paise": 2850,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 12,
+      "price_paise": 17100,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 24,
+      "price_paise": 4275,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 16,
+      "price_paise": 11400,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 33,
+      "price_paise": 5000,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-APPAREL-1",
+      "units": 3,
+      "price_paise": 170910,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-APPAREL-2",
+      "units": 1,
+      "price_paise": 219900,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 169900,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-APPAREL-4",
+      "units": 1,
+      "price_paise": 157395,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 189905,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 99900,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-APPAREL-8",
+      "units": 4,
+      "price_paise": 83895,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10341000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 0,
+      "price_paise": 3190000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3290000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 2,
+      "price_paise": 2309895,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 6,
+      "price_paise": 136395,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3673950,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 0,
+      "price_paise": 699500,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 3,
+      "price_paise": 1049895,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PHARMA-1",
+      "units": 1,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PHARMA-2",
+      "units": 4,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PHARMA-3",
+      "units": 7,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PHARMA-4",
+      "units": 2,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PHARMA-5",
+      "units": 0,
+      "price_paise": 83250,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 61200,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PHARMA-7",
+      "units": 6,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-22",
+      "sku": "DEMO-PHARMA-8",
+      "units": 1,
+      "price_paise": 54500,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 8,
+      "price_paise": 5800,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 200,
+      "price_paise": 2565,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 28,
+      "price_paise": 5250,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 4,
+      "price_paise": 18900,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 40,
+      "price_paise": 4050,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 23,
+      "price_paise": 10800,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 21,
+      "price_paise": 5000,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-APPAREL-1",
+      "units": 0,
+      "price_paise": 180405,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-APPAREL-2",
+      "units": 2,
+      "price_paise": 219900,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-APPAREL-3",
+      "units": 1,
+      "price_paise": 152910,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-APPAREL-4",
+      "units": 2,
+      "price_paise": 134910,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-APPAREL-5",
+      "units": 2,
+      "price_paise": 179910,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 94905,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-APPAREL-8",
+      "units": 0,
+      "price_paise": 71910,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10915500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 3,
+      "price_paise": 2871000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3290000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 2,
+      "price_paise": 2309895,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 3,
+      "price_paise": 123405,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3324050,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 0,
+      "price_paise": 664525,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 1,
+      "price_paise": 999900,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PHARMA-1",
+      "units": 2,
+      "price_paise": 617405,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PHARMA-2",
+      "units": 5,
+      "price_paise": 28350,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PHARMA-3",
+      "units": 3,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PHARMA-4",
+      "units": 0,
+      "price_paise": 31350,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PHARMA-5",
+      "units": 0,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 64600,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PHARMA-7",
+      "units": 6,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-23",
+      "sku": "DEMO-PHARMA-8",
+      "units": 4,
+      "price_paise": 51775,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 32,
+      "price_paise": 5220,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 30,
+      "price_paise": 2800,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 50,
+      "price_paise": 5000,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 0,
+      "price_paise": 17100,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 23,
+      "price_paise": 4275,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 10,
+      "price_paise": 12000,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 11,
+      "price_paise": 5000,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-APPAREL-1",
+      "units": 1,
+      "price_paise": 180405,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-APPAREL-2",
+      "units": 2,
+      "price_paise": 197910,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 161405,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-APPAREL-4",
+      "units": 2,
+      "price_paise": 134910,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-APPAREL-5",
+      "units": 1,
+      "price_paise": 209895,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-APPAREL-6",
+      "units": 2,
+      "price_paise": 99900,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-APPAREL-8",
+      "units": 1,
+      "price_paise": 83895,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 1,
+      "price_paise": 10341000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 0,
+      "price_paise": 2871000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 2,
+      "price_paise": 3125500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 0,
+      "price_paise": 1979910,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 3,
+      "price_paise": 116910,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 1,
+      "price_paise": 3499000,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 1,
+      "price_paise": 664525,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 1,
+      "price_paise": 1049895,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PHARMA-1",
+      "units": 2,
+      "price_paise": 617405,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PHARMA-2",
+      "units": 9,
+      "price_paise": 28350,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PHARMA-3",
+      "units": 1,
+      "price_paise": 23275,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PHARMA-4",
+      "units": 2,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PHARMA-5",
+      "units": 2,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PHARMA-6",
+      "units": 4,
+      "price_paise": 64600,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PHARMA-7",
+      "units": 4,
+      "price_paise": 9025,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-24",
+      "sku": "DEMO-PHARMA-8",
+      "units": 3,
+      "price_paise": 54500,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 39,
+      "price_paise": 5220,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 275,
+      "price_paise": 2430,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 35,
+      "price_paise": 5250,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 113,
+      "price_paise": 2850,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 17,
+      "price_paise": 16200,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 24,
+      "price_paise": 4050,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 19,
+      "price_paise": 12000,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 0,
+      "price_paise": 4500,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-APPAREL-1",
+      "units": 0,
+      "price_paise": 189900,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-APPAREL-2",
+      "units": 1,
+      "price_paise": 197910,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-APPAREL-3",
+      "units": 1,
+      "price_paise": 169900,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-APPAREL-4",
+      "units": 1,
+      "price_paise": 149900,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 179910,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-APPAREL-6",
+      "units": 2,
+      "price_paise": 99900,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-APPAREL-8",
+      "units": 3,
+      "price_paise": 75905,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 11490000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 3,
+      "price_paise": 3030500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 2,
+      "price_paise": 3454500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 1,
+      "price_paise": 2309895,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 3,
+      "price_paise": 129900,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3324050,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 0,
+      "price_paise": 664525,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 1,
+      "price_paise": 949905,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PHARMA-1",
+      "units": 1,
+      "price_paise": 617405,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PHARMA-2",
+      "units": 6,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PHARMA-3",
+      "units": 4,
+      "price_paise": 22050,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PHARMA-4",
+      "units": 3,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PHARMA-5",
+      "units": 2,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PHARMA-6",
+      "units": 3,
+      "price_paise": 64600,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PHARMA-7",
+      "units": 1,
+      "price_paise": 9025,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-25",
+      "sku": "DEMO-PHARMA-8",
+      "units": 5,
+      "price_paise": 54500,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 15,
+      "price_paise": 6000,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 157,
+      "price_paise": 2800,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 46,
+      "price_paise": 5000,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 31,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 12,
+      "price_paise": 18900,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 29,
+      "price_paise": 4275,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 10,
+      "price_paise": 11400,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 0,
+      "price_paise": 5000,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-APPAREL-1",
+      "units": 1,
+      "price_paise": 180405,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-APPAREL-2",
+      "units": 0,
+      "price_paise": 197910,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 178395,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-APPAREL-4",
+      "units": 3,
+      "price_paise": 134910,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 189905,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 99900,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-APPAREL-8",
+      "units": 0,
+      "price_paise": 71910,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 1,
+      "price_paise": 10915500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 1,
+      "price_paise": 2871000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3454500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 0,
+      "price_paise": 2309895,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 3,
+      "price_paise": 123405,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3673950,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 2,
+      "price_paise": 734475,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 0,
+      "price_paise": 949905,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PHARMA-1",
+      "units": 1,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PHARMA-2",
+      "units": 3,
+      "price_paise": 28350,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PHARMA-3",
+      "units": 2,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PHARMA-4",
+      "units": 1,
+      "price_paise": 31350,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PHARMA-5",
+      "units": 0,
+      "price_paise": 87875,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PHARMA-6",
+      "units": 0,
+      "price_paise": 61200,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PHARMA-7",
+      "units": 12,
+      "price_paise": 8550,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-26",
+      "sku": "DEMO-PHARMA-8",
+      "units": 3,
+      "price_paise": 54500,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 4,
+      "price_paise": 6000,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 0,
+      "price_paise": 2565,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 27,
+      "price_paise": 4750,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 2850,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 7,
+      "price_paise": 16200,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 26,
+      "price_paise": 4725,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 14,
+      "price_paise": 10800,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 0,
+      "price_paise": 4500,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-APPAREL-1",
+      "units": 3,
+      "price_paise": 170910,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-APPAREL-2",
+      "units": 0,
+      "price_paise": 197910,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 161405,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-APPAREL-4",
+      "units": 2,
+      "price_paise": 142405,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-APPAREL-5",
+      "units": 1,
+      "price_paise": 179910,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 99900,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-APPAREL-7",
+      "units": 2,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-APPAREL-8",
+      "units": 0,
+      "price_paise": 71910,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10915500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 0,
+      "price_paise": 3030500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3454500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 2,
+      "price_paise": 2089905,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 4,
+      "price_paise": 116910,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3324050,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 1,
+      "price_paise": 699500,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 2,
+      "price_paise": 899910,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PHARMA-1",
+      "units": 2,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PHARMA-2",
+      "units": 8,
+      "price_paise": 29925,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PHARMA-3",
+      "units": 2,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PHARMA-4",
+      "units": 2,
+      "price_paise": 29700,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PHARMA-5",
+      "units": 0,
+      "price_paise": 83250,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PHARMA-6",
+      "units": 0,
+      "price_paise": 68000,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PHARMA-7",
+      "units": 9,
+      "price_paise": 9025,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-27",
+      "sku": "DEMO-PHARMA-8",
+      "units": 0,
+      "price_paise": 49050,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 0,
+      "price_paise": 6000,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 221,
+      "price_paise": 2430,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 46,
+      "price_paise": 4750,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 9,
+      "price_paise": 18900,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 37,
+      "price_paise": 4275,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 22,
+      "price_paise": 12000,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 17,
+      "price_paise": 5250,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-APPAREL-1",
+      "units": 0,
+      "price_paise": 199395,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-APPAREL-2",
+      "units": 3,
+      "price_paise": 219900,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 152910,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-APPAREL-4",
+      "units": 1,
+      "price_paise": 134910,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-APPAREL-5",
+      "units": 1,
+      "price_paise": 209895,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 99900,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-APPAREL-8",
+      "units": 0,
+      "price_paise": 79900,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 2,
+      "price_paise": 11490000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 0,
+      "price_paise": 2871000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3125500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 0,
+      "price_paise": 1979910,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 12,
+      "price_paise": 116910,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3499000,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 0,
+      "price_paise": 699500,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 1,
+      "price_paise": 999900,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PHARMA-1",
+      "units": 2,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PHARMA-2",
+      "units": 1,
+      "price_paise": 28350,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PHARMA-3",
+      "units": 2,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PHARMA-4",
+      "units": 2,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PHARMA-5",
+      "units": 1,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PHARMA-6",
+      "units": 0,
+      "price_paise": 61200,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PHARMA-7",
+      "units": 5,
+      "price_paise": 9025,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-28",
+      "sku": "DEMO-PHARMA-8",
+      "units": 0,
+      "price_paise": 54500,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 0,
+      "price_paise": 6000,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 153,
+      "price_paise": 2700,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 38,
+      "price_paise": 5000,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 20,
+      "price_paise": 18900,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 32,
+      "price_paise": 4275,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 15,
+      "price_paise": 12000,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 16,
+      "price_paise": 5000,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-APPAREL-1",
+      "units": 1,
+      "price_paise": 199395,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-APPAREL-2",
+      "units": 3,
+      "price_paise": 219900,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 178395,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-APPAREL-4",
+      "units": 5,
+      "price_paise": 134910,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-APPAREL-5",
+      "units": 2,
+      "price_paise": 179910,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 94905,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-APPAREL-8",
+      "units": 2,
+      "price_paise": 75905,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10915500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 1,
+      "price_paise": 3030500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3125500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 0,
+      "price_paise": 2199900,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 6,
+      "price_paise": 129900,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 2,
+      "price_paise": 3149100,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 0,
+      "price_paise": 734475,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 3,
+      "price_paise": 949905,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PHARMA-1",
+      "units": 1,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PHARMA-2",
+      "units": 2,
+      "price_paise": 28350,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PHARMA-3",
+      "units": 0,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PHARMA-4",
+      "units": 2,
+      "price_paise": 29700,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PHARMA-5",
+      "units": 0,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 68000,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PHARMA-7",
+      "units": 6,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-29",
+      "sku": "DEMO-PHARMA-8",
+      "units": 3,
+      "price_paise": 54500,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 0,
+      "price_paise": 6000,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 58,
+      "price_paise": 2565,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 24,
+      "price_paise": 5250,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 7,
+      "price_paise": 16200,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 18,
+      "price_paise": 4725,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 19,
+      "price_paise": 12000,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 25,
+      "price_paise": 5000,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-APPAREL-1",
+      "units": 1,
+      "price_paise": 170910,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-APPAREL-2",
+      "units": 0,
+      "price_paise": 197910,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 152910,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-APPAREL-4",
+      "units": 0,
+      "price_paise": 149900,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 199900,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-APPAREL-6",
+      "units": 1,
+      "price_paise": 94905,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-APPAREL-8",
+      "units": 7,
+      "price_paise": 71910,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10915500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 1,
+      "price_paise": 3349500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3125500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 1,
+      "price_paise": 1979910,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 3,
+      "price_paise": 123405,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3499000,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 0,
+      "price_paise": 629550,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 2,
+      "price_paise": 1049895,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PHARMA-1",
+      "units": 1,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PHARMA-2",
+      "units": 5,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PHARMA-3",
+      "units": 2,
+      "price_paise": 22050,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PHARMA-4",
+      "units": 2,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PHARMA-5",
+      "units": 1,
+      "price_paise": 83250,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PHARMA-6",
+      "units": 3,
+      "price_paise": 68000,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PHARMA-7",
+      "units": 5,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-30",
+      "sku": "DEMO-PHARMA-8",
+      "units": 1,
+      "price_paise": 54500,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 11,
+      "price_paise": 5220,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 222,
+      "price_paise": 2700,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 52,
+      "price_paise": 4500,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 37,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 9,
+      "price_paise": 18000,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 28,
+      "price_paise": 4725,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 4,
+      "price_paise": 11400,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 33,
+      "price_paise": 5000,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-APPAREL-1",
+      "units": 3,
+      "price_paise": 199395,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-APPAREL-2",
+      "units": 1,
+      "price_paise": 208905,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-APPAREL-3",
+      "units": 1,
+      "price_paise": 161405,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-APPAREL-4",
+      "units": 5,
+      "price_paise": 157395,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 179910,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-APPAREL-6",
+      "units": 1,
+      "price_paise": 94905,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-APPAREL-8",
+      "units": 0,
+      "price_paise": 75905,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10341000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 2,
+      "price_paise": 3349500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 3,
+      "price_paise": 3290000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 9,
+      "price_paise": 2089905,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 5,
+      "price_paise": 123405,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3499000,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 3,
+      "price_paise": 699500,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 2,
+      "price_paise": 949905,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PHARMA-1",
+      "units": 2,
+      "price_paise": 584910,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PHARMA-2",
+      "units": 1,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PHARMA-3",
+      "units": 2,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PHARMA-4",
+      "units": 2,
+      "price_paise": 29700,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PHARMA-5",
+      "units": 2,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 68000,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PHARMA-7",
+      "units": 6,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-10-31",
+      "sku": "DEMO-PHARMA-8",
+      "units": 2,
+      "price_paise": 54500,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 37,
+      "price_paise": 6000,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 87,
+      "price_paise": 2800,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 43,
+      "price_paise": 4500,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 107,
+      "price_paise": 2850,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 16,
+      "price_paise": 18900,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 29,
+      "price_paise": 4725,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 0,
+      "price_paise": 12600,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 18,
+      "price_paise": 5000,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-APPAREL-1",
+      "units": 0,
+      "price_paise": 170910,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-APPAREL-2",
+      "units": 1,
+      "price_paise": 208905,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 169900,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-APPAREL-4",
+      "units": 0,
+      "price_paise": 134910,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 189905,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 94905,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-APPAREL-8",
+      "units": 1,
+      "price_paise": 75905,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 1,
+      "price_paise": 12064500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 0,
+      "price_paise": 3349500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 2961000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 2,
+      "price_paise": 2309895,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 4,
+      "price_paise": 123405,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3499000,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 2,
+      "price_paise": 664525,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 2,
+      "price_paise": 999900,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PHARMA-1",
+      "units": 2,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PHARMA-2",
+      "units": 17,
+      "price_paise": 28350,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PHARMA-3",
+      "units": 2,
+      "price_paise": 23275,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PHARMA-4",
+      "units": 3,
+      "price_paise": 29700,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PHARMA-5",
+      "units": 1,
+      "price_paise": 87875,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PHARMA-6",
+      "units": 4,
+      "price_paise": 64600,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PHARMA-7",
+      "units": 5,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-01",
+      "sku": "DEMO-PHARMA-8",
+      "units": 3,
+      "price_paise": 51775,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 10,
+      "price_paise": 5800,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 115,
+      "price_paise": 2800,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 13,
+      "price_paise": 5000,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 2850,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 11,
+      "price_paise": 18000,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 21,
+      "price_paise": 4275,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 0,
+      "price_paise": 11400,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 14,
+      "price_paise": 4500,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-APPAREL-1",
+      "units": 2,
+      "price_paise": 170910,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-APPAREL-2",
+      "units": 1,
+      "price_paise": 208905,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 178395,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-APPAREL-4",
+      "units": 1,
+      "price_paise": 157395,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 209895,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 99900,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-APPAREL-8",
+      "units": 1,
+      "price_paise": 71910,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10915500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 0,
+      "price_paise": 2871000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3454500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 1,
+      "price_paise": 1979910,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 6,
+      "price_paise": 123405,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 1,
+      "price_paise": 3324050,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 1,
+      "price_paise": 699500,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 2,
+      "price_paise": 1049895,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PHARMA-1",
+      "units": 2,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PHARMA-2",
+      "units": 2,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PHARMA-3",
+      "units": 5,
+      "price_paise": 22050,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PHARMA-4",
+      "units": 1,
+      "price_paise": 31350,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PHARMA-5",
+      "units": 1,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 61200,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PHARMA-7",
+      "units": 5,
+      "price_paise": 9025,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-02",
+      "sku": "DEMO-PHARMA-8",
+      "units": 0,
+      "price_paise": 54500,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 20,
+      "price_paise": 5510,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 8,
+      "price_paise": 2800,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 31,
+      "price_paise": 4750,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 67,
+      "price_paise": 2700,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 12,
+      "price_paise": 18000,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 30,
+      "price_paise": 4275,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 26,
+      "price_paise": 11400,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 0,
+      "price_paise": 5250,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-APPAREL-1",
+      "units": 0,
+      "price_paise": 189900,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-APPAREL-2",
+      "units": 2,
+      "price_paise": 230895,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 169900,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-APPAREL-4",
+      "units": 2,
+      "price_paise": 149900,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 209895,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 89910,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-APPAREL-8",
+      "units": 0,
+      "price_paise": 71910,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 11490000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 1,
+      "price_paise": 3030500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3454500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 2,
+      "price_paise": 1979910,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 5,
+      "price_paise": 136395,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3149100,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 1,
+      "price_paise": 629550,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 1,
+      "price_paise": 1049895,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PHARMA-1",
+      "units": 1,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PHARMA-2",
+      "units": 1,
+      "price_paise": 28350,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PHARMA-3",
+      "units": 0,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PHARMA-4",
+      "units": 2,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PHARMA-5",
+      "units": 1,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PHARMA-6",
+      "units": 0,
+      "price_paise": 64600,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PHARMA-7",
+      "units": 3,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-03",
+      "sku": "DEMO-PHARMA-8",
+      "units": 2,
+      "price_paise": 49050,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 38,
+      "price_paise": 5800,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 0,
+      "price_paise": 2430,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 62,
+      "price_paise": 4500,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 44,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 12,
+      "price_paise": 17100,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 23,
+      "price_paise": 4050,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 32,
+      "price_paise": 11400,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 0,
+      "price_paise": 4500,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-APPAREL-1",
+      "units": 0,
+      "price_paise": 170910,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-APPAREL-2",
+      "units": 1,
+      "price_paise": 230895,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 152910,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-APPAREL-4",
+      "units": 0,
+      "price_paise": 157395,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-APPAREL-5",
+      "units": 1,
+      "price_paise": 209895,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 94905,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-APPAREL-8",
+      "units": 0,
+      "price_paise": 75905,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10341000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 0,
+      "price_paise": 3190000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 2961000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 3,
+      "price_paise": 2089905,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 7,
+      "price_paise": 136395,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3499000,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 1,
+      "price_paise": 664525,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 1,
+      "price_paise": 1049895,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PHARMA-1",
+      "units": 2,
+      "price_paise": 617405,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PHARMA-2",
+      "units": 4,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PHARMA-3",
+      "units": 4,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PHARMA-4",
+      "units": 8,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PHARMA-5",
+      "units": 1,
+      "price_paise": 83250,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PHARMA-6",
+      "units": 3,
+      "price_paise": 68000,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PHARMA-7",
+      "units": 5,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-04",
+      "sku": "DEMO-PHARMA-8",
+      "units": 3,
+      "price_paise": 51775,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 0,
+      "price_paise": 5800,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 0,
+      "price_paise": 2565,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 15,
+      "price_paise": 4500,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 33,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 12,
+      "price_paise": 16200,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 23,
+      "price_paise": 4725,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 2,
+      "price_paise": 10800,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 0,
+      "price_paise": 4500,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-APPAREL-1",
+      "units": 3,
+      "price_paise": 180405,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-APPAREL-2",
+      "units": 0,
+      "price_paise": 230895,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 169900,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-APPAREL-4",
+      "units": 4,
+      "price_paise": 142405,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-APPAREL-5",
+      "units": 1,
+      "price_paise": 189905,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-APPAREL-6",
+      "units": 2,
+      "price_paise": 94905,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-APPAREL-8",
+      "units": 1,
+      "price_paise": 79900,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 12064500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 1,
+      "price_paise": 3349500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3125500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 1,
+      "price_paise": 2089905,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 1,
+      "price_paise": 136395,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3499000,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 2,
+      "price_paise": 629550,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 1,
+      "price_paise": 1049895,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PHARMA-1",
+      "units": 0,
+      "price_paise": 584910,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PHARMA-2",
+      "units": 5,
+      "price_paise": 28350,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PHARMA-3",
+      "units": 1,
+      "price_paise": 23275,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PHARMA-4",
+      "units": 2,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PHARMA-5",
+      "units": 2,
+      "price_paise": 83250,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PHARMA-6",
+      "units": 2,
+      "price_paise": 68000,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PHARMA-7",
+      "units": 5,
+      "price_paise": 8550,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-05",
+      "sku": "DEMO-PHARMA-8",
+      "units": 2,
+      "price_paise": 49050,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 14,
+      "price_paise": 6000,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 116,
+      "price_paise": 2565,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 20,
+      "price_paise": 5250,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 44,
+      "price_paise": 2700,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 15,
+      "price_paise": 17100,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 36,
+      "price_paise": 4500,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 0,
+      "price_paise": 12000,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 9,
+      "price_paise": 4750,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-APPAREL-1",
+      "units": 1,
+      "price_paise": 180405,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-APPAREL-2",
+      "units": 1,
+      "price_paise": 219900,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 152910,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-APPAREL-4",
+      "units": 3,
+      "price_paise": 134910,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-APPAREL-5",
+      "units": 2,
+      "price_paise": 179910,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-APPAREL-6",
+      "units": 1,
+      "price_paise": 99900,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-APPAREL-8",
+      "units": 0,
+      "price_paise": 71910,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 1,
+      "price_paise": 10915500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 2,
+      "price_paise": 2871000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 2961000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 3,
+      "price_paise": 2199900,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 12,
+      "price_paise": 116910,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3324050,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 1,
+      "price_paise": 664525,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 1,
+      "price_paise": 999900,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PHARMA-1",
+      "units": 0,
+      "price_paise": 617405,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PHARMA-2",
+      "units": 7,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PHARMA-3",
+      "units": 3,
+      "price_paise": 23275,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PHARMA-4",
+      "units": 0,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PHARMA-5",
+      "units": 2,
+      "price_paise": 87875,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PHARMA-6",
+      "units": 4,
+      "price_paise": 68000,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PHARMA-7",
+      "units": 6,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-06",
+      "sku": "DEMO-PHARMA-8",
+      "units": 3,
+      "price_paise": 51775,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 44,
+      "price_paise": 5510,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 125,
+      "price_paise": 2800,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 58,
+      "price_paise": 5250,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 56,
+      "price_paise": 2700,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 10,
+      "price_paise": 18000,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 34,
+      "price_paise": 4725,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 0,
+      "price_paise": 10800,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 22,
+      "price_paise": 5250,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-APPAREL-1",
+      "units": 4,
+      "price_paise": 170910,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-APPAREL-2",
+      "units": 3,
+      "price_paise": 230895,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-APPAREL-3",
+      "units": 1,
+      "price_paise": 161405,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-APPAREL-4",
+      "units": 3,
+      "price_paise": 149900,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-APPAREL-5",
+      "units": 1,
+      "price_paise": 189905,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-APPAREL-6",
+      "units": 1,
+      "price_paise": 104895,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-APPAREL-8",
+      "units": 2,
+      "price_paise": 75905,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10915500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 2,
+      "price_paise": 3349500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3290000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 4,
+      "price_paise": 1979910,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 12,
+      "price_paise": 136395,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3324050,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 1,
+      "price_paise": 629550,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 0,
+      "price_paise": 1049895,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PHARMA-1",
+      "units": 1,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PHARMA-2",
+      "units": 11,
+      "price_paise": 29925,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PHARMA-3",
+      "units": 4,
+      "price_paise": 23275,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PHARMA-4",
+      "units": 0,
+      "price_paise": 29700,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PHARMA-5",
+      "units": 0,
+      "price_paise": 83250,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PHARMA-6",
+      "units": 5,
+      "price_paise": 68000,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PHARMA-7",
+      "units": 2,
+      "price_paise": 9025,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-07",
+      "sku": "DEMO-PHARMA-8",
+      "units": 6,
+      "price_paise": 49050,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 0,
+      "price_paise": 5220,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 126,
+      "price_paise": 2800,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 30,
+      "price_paise": 5250,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 44,
+      "price_paise": 2700,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 11,
+      "price_paise": 18900,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 17,
+      "price_paise": 4275,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 0,
+      "price_paise": 12000,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 31,
+      "price_paise": 4750,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-APPAREL-1",
+      "units": 1,
+      "price_paise": 189900,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-APPAREL-2",
+      "units": 2,
+      "price_paise": 208905,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-APPAREL-3",
+      "units": 2,
+      "price_paise": 161405,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-APPAREL-4",
+      "units": 0,
+      "price_paise": 142405,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-APPAREL-5",
+      "units": 1,
+      "price_paise": 199900,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-APPAREL-6",
+      "units": 1,
+      "price_paise": 89910,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-APPAREL-7",
+      "units": 1,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-APPAREL-8",
+      "units": 2,
+      "price_paise": 75905,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 11490000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 0,
+      "price_paise": 3190000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 1,
+      "price_paise": 2961000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 5,
+      "price_paise": 2089905,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 4,
+      "price_paise": 136395,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3673950,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 0,
+      "price_paise": 664525,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 1,
+      "price_paise": 949905,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PHARMA-1",
+      "units": 2,
+      "price_paise": 584910,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PHARMA-2",
+      "units": 4,
+      "price_paise": 29925,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PHARMA-3",
+      "units": 7,
+      "price_paise": 23275,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PHARMA-4",
+      "units": 0,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PHARMA-5",
+      "units": 0,
+      "price_paise": 87875,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 64600,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PHARMA-7",
+      "units": 6,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-08",
+      "sku": "DEMO-PHARMA-8",
+      "units": 0,
+      "price_paise": 54500,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 19,
+      "price_paise": 6000,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 132,
+      "price_paise": 2700,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 20,
+      "price_paise": 5000,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 17,
+      "price_paise": 18900,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 27,
+      "price_paise": 4050,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 13,
+      "price_paise": 12000,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 17,
+      "price_paise": 4750,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-APPAREL-1",
+      "units": 3,
+      "price_paise": 180405,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-APPAREL-2",
+      "units": 1,
+      "price_paise": 219900,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 178395,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-APPAREL-4",
+      "units": 4,
+      "price_paise": 134910,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 189905,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 89910,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-APPAREL-8",
+      "units": 1,
+      "price_paise": 75905,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 2,
+      "price_paise": 10341000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 3,
+      "price_paise": 2871000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3125500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 0,
+      "price_paise": 2199900,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 3,
+      "price_paise": 116910,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3149100,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 1,
+      "price_paise": 734475,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 4,
+      "price_paise": 1049895,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PHARMA-1",
+      "units": 2,
+      "price_paise": 584910,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PHARMA-2",
+      "units": 4,
+      "price_paise": 29925,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PHARMA-3",
+      "units": 5,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PHARMA-4",
+      "units": 0,
+      "price_paise": 31350,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PHARMA-5",
+      "units": 0,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 61200,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PHARMA-7",
+      "units": 4,
+      "price_paise": 9025,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-09",
+      "sku": "DEMO-PHARMA-8",
+      "units": 1,
+      "price_paise": 51775,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 15,
+      "price_paise": 5220,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 300,
+      "price_paise": 2430,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 59,
+      "price_paise": 4750,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 2850,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 19,
+      "price_paise": 17100,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 25,
+      "price_paise": 4500,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 9,
+      "price_paise": 12600,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 33,
+      "price_paise": 4750,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-APPAREL-1",
+      "units": 1,
+      "price_paise": 199395,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-APPAREL-2",
+      "units": 1,
+      "price_paise": 208905,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 169900,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-APPAREL-4",
+      "units": 1,
+      "price_paise": 142405,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-APPAREL-5",
+      "units": 1,
+      "price_paise": 179910,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 89910,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-APPAREL-8",
+      "units": 0,
+      "price_paise": 75905,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 12064500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 1,
+      "price_paise": 3190000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3125500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 0,
+      "price_paise": 1979910,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 1,
+      "price_paise": 123405,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 1,
+      "price_paise": 3149100,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 1,
+      "price_paise": 629550,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 0,
+      "price_paise": 999900,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PHARMA-1",
+      "units": 1,
+      "price_paise": 617405,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PHARMA-2",
+      "units": 0,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PHARMA-3",
+      "units": 4,
+      "price_paise": 22050,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PHARMA-4",
+      "units": 0,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PHARMA-5",
+      "units": 2,
+      "price_paise": 87875,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 68000,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PHARMA-7",
+      "units": 3,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-10",
+      "sku": "DEMO-PHARMA-8",
+      "units": 2,
+      "price_paise": 54500,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 14,
+      "price_paise": 5510,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 0,
+      "price_paise": 2700,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 29,
+      "price_paise": 4750,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 0,
+      "price_paise": 17100,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 32,
+      "price_paise": 4275,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 7,
+      "price_paise": 12000,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 15,
+      "price_paise": 5000,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-APPAREL-1",
+      "units": 2,
+      "price_paise": 180405,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-APPAREL-2",
+      "units": 2,
+      "price_paise": 219900,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 178395,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-APPAREL-4",
+      "units": 2,
+      "price_paise": 134910,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 209895,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 89910,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-APPAREL-8",
+      "units": 2,
+      "price_paise": 79900,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 1,
+      "price_paise": 10915500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 0,
+      "price_paise": 3030500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 1,
+      "price_paise": 2961000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 1,
+      "price_paise": 1979910,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 8,
+      "price_paise": 129900,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3324050,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 1,
+      "price_paise": 734475,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 1,
+      "price_paise": 949905,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PHARMA-1",
+      "units": 2,
+      "price_paise": 584910,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PHARMA-2",
+      "units": 5,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PHARMA-3",
+      "units": 2,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PHARMA-4",
+      "units": 0,
+      "price_paise": 29700,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PHARMA-5",
+      "units": 1,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PHARMA-6",
+      "units": 0,
+      "price_paise": 68000,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PHARMA-7",
+      "units": 16,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-11",
+      "sku": "DEMO-PHARMA-8",
+      "units": 2,
+      "price_paise": 49050,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 21,
+      "price_paise": 5510,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 220,
+      "price_paise": 2430,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 44,
+      "price_paise": 4750,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 0,
+      "price_paise": 16200,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 43,
+      "price_paise": 4275,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 11,
+      "price_paise": 12000,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 21,
+      "price_paise": 5250,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-APPAREL-1",
+      "units": 2,
+      "price_paise": 199395,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-APPAREL-2",
+      "units": 2,
+      "price_paise": 208905,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-APPAREL-3",
+      "units": 1,
+      "price_paise": 161405,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-APPAREL-4",
+      "units": 1,
+      "price_paise": 157395,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 199900,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-APPAREL-6",
+      "units": 1,
+      "price_paise": 94905,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-APPAREL-8",
+      "units": 3,
+      "price_paise": 71910,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 11490000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 2,
+      "price_paise": 3190000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3125500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 2,
+      "price_paise": 1979910,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 7,
+      "price_paise": 136395,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3673950,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 2,
+      "price_paise": 699500,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 0,
+      "price_paise": 999900,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PHARMA-1",
+      "units": 0,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PHARMA-2",
+      "units": 8,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PHARMA-3",
+      "units": 1,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PHARMA-4",
+      "units": 2,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PHARMA-5",
+      "units": 0,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 64600,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PHARMA-7",
+      "units": 6,
+      "price_paise": 9025,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-12",
+      "sku": "DEMO-PHARMA-8",
+      "units": 2,
+      "price_paise": 54500,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 37,
+      "price_paise": 5510,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 136,
+      "price_paise": 2700,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 36,
+      "price_paise": 4500,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 2850,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 0,
+      "price_paise": 18000,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 44,
+      "price_paise": 4275,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 25,
+      "price_paise": 10800,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 31,
+      "price_paise": 4750,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-APPAREL-1",
+      "units": 1,
+      "price_paise": 189900,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-APPAREL-2",
+      "units": 2,
+      "price_paise": 219900,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 178395,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-APPAREL-4",
+      "units": 3,
+      "price_paise": 134910,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 199900,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 104895,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-APPAREL-8",
+      "units": 1,
+      "price_paise": 75905,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10915500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 1,
+      "price_paise": 2871000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 2961000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 5,
+      "price_paise": 2089905,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 10,
+      "price_paise": 136395,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3673950,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 2,
+      "price_paise": 629550,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 2,
+      "price_paise": 949905,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PHARMA-1",
+      "units": 1,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PHARMA-2",
+      "units": 12,
+      "price_paise": 29925,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PHARMA-3",
+      "units": 1,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PHARMA-4",
+      "units": 5,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PHARMA-5",
+      "units": 1,
+      "price_paise": 87875,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 64600,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PHARMA-7",
+      "units": 5,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-13",
+      "sku": "DEMO-PHARMA-8",
+      "units": 3,
+      "price_paise": 51775,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 0,
+      "price_paise": 6000,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 76,
+      "price_paise": 2700,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 28,
+      "price_paise": 5000,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 0,
+      "price_paise": 2700,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 0,
+      "price_paise": 17100,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 0,
+      "price_paise": 4050,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 19,
+      "price_paise": 12600,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 13,
+      "price_paise": 4500,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-APPAREL-1",
+      "units": 2,
+      "price_paise": 189900,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-APPAREL-2",
+      "units": 2,
+      "price_paise": 219900,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-APPAREL-3",
+      "units": 1,
+      "price_paise": 161405,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-APPAREL-4",
+      "units": 2,
+      "price_paise": 134910,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 189905,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-APPAREL-6",
+      "units": 2,
+      "price_paise": 99900,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-APPAREL-8",
+      "units": 1,
+      "price_paise": 83895,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 11490000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 1,
+      "price_paise": 3349500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 1,
+      "price_paise": 3125500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 4,
+      "price_paise": 2199900,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 7,
+      "price_paise": 116910,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3673950,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 2,
+      "price_paise": 664525,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 1,
+      "price_paise": 949905,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PHARMA-1",
+      "units": 3,
+      "price_paise": 584910,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PHARMA-2",
+      "units": 6,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PHARMA-3",
+      "units": 2,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PHARMA-4",
+      "units": 0,
+      "price_paise": 29700,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PHARMA-5",
+      "units": 2,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PHARMA-6",
+      "units": 3,
+      "price_paise": 61200,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PHARMA-7",
+      "units": 9,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-14",
+      "sku": "DEMO-PHARMA-8",
+      "units": 0,
+      "price_paise": 49050,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 16,
+      "price_paise": 5510,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 0,
+      "price_paise": 2430,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 0,
+      "price_paise": 5000,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 41,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 12,
+      "price_paise": 18000,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 36,
+      "price_paise": 4500,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 14,
+      "price_paise": 10800,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 23,
+      "price_paise": 5000,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-APPAREL-1",
+      "units": 0,
+      "price_paise": 189900,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-APPAREL-2",
+      "units": 6,
+      "price_paise": 208905,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 169900,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-APPAREL-4",
+      "units": 2,
+      "price_paise": 149900,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 179910,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 99900,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-APPAREL-8",
+      "units": 2,
+      "price_paise": 71910,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10341000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 0,
+      "price_paise": 3349500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3454500,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 2,
+      "price_paise": 2199900,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 8,
+      "price_paise": 116910,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3324050,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 0,
+      "price_paise": 699500,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 2,
+      "price_paise": 1049895,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PHARMA-1",
+      "units": 0,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PHARMA-2",
+      "units": 3,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PHARMA-3",
+      "units": 2,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PHARMA-4",
+      "units": 0,
+      "price_paise": 29700,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PHARMA-5",
+      "units": 0,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 61200,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PHARMA-7",
+      "units": 7,
+      "price_paise": 9025,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-15",
+      "sku": "DEMO-PHARMA-8",
+      "units": 1,
+      "price_paise": 51775,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 13,
+      "price_paise": 5220,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 0,
+      "price_paise": 2800,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 0,
+      "price_paise": 4500,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 45,
+      "price_paise": 2850,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 12,
+      "price_paise": 18000,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 44,
+      "price_paise": 4050,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 9,
+      "price_paise": 11400,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 19,
+      "price_paise": 4750,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-APPAREL-1",
+      "units": 0,
+      "price_paise": 199395,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-APPAREL-2",
+      "units": 0,
+      "price_paise": 208905,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 161405,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-APPAREL-4",
+      "units": 0,
+      "price_paise": 149900,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 209895,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 99900,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-APPAREL-8",
+      "units": 0,
+      "price_paise": 83895,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10915500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 0,
+      "price_paise": 3349500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 2961000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 1,
+      "price_paise": 2089905,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 7,
+      "price_paise": 136395,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 1,
+      "price_paise": 3673950,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 0,
+      "price_paise": 734475,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 0,
+      "price_paise": 899910,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PHARMA-1",
+      "units": 2,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PHARMA-2",
+      "units": 5,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PHARMA-3",
+      "units": 7,
+      "price_paise": 22050,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PHARMA-4",
+      "units": 1,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PHARMA-5",
+      "units": 1,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 68000,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PHARMA-7",
+      "units": 4,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-16",
+      "sku": "DEMO-PHARMA-8",
+      "units": 0,
+      "price_paise": 51775,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 18,
+      "price_paise": 6000,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 0,
+      "price_paise": 2700,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 0,
+      "price_paise": 5250,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 53,
+      "price_paise": 2850,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 9,
+      "price_paise": 18000,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 7,
+      "price_paise": 4725,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 14,
+      "price_paise": 12000,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 23,
+      "price_paise": 5000,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-APPAREL-1",
+      "units": 2,
+      "price_paise": 189900,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-APPAREL-2",
+      "units": 0,
+      "price_paise": 219900,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 178395,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-APPAREL-4",
+      "units": 1,
+      "price_paise": 157395,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-APPAREL-5",
+      "units": 0,
+      "price_paise": 179910,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 89910,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-APPAREL-8",
+      "units": 1,
+      "price_paise": 83895,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 11490000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 0,
+      "price_paise": 3190000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3290000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 2,
+      "price_paise": 2309895,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 3,
+      "price_paise": 116910,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3149100,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 0,
+      "price_paise": 664525,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 0,
+      "price_paise": 949905,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PHARMA-1",
+      "units": 1,
+      "price_paise": 617405,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PHARMA-2",
+      "units": 1,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PHARMA-3",
+      "units": 2,
+      "price_paise": 22050,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PHARMA-4",
+      "units": 1,
+      "price_paise": 29700,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PHARMA-5",
+      "units": 0,
+      "price_paise": 83250,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PHARMA-6",
+      "units": 0,
+      "price_paise": 68000,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PHARMA-7",
+      "units": 2,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-17",
+      "sku": "DEMO-PHARMA-8",
+      "units": 1,
+      "price_paise": 49050,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 22,
+      "price_paise": 5220,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 149,
+      "price_paise": 2430,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 38,
+      "price_paise": 5250,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 42,
+      "price_paise": 2700,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 24,
+      "price_paise": 18000,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 43,
+      "price_paise": 4275,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 17,
+      "price_paise": 12000,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 27,
+      "price_paise": 5000,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-APPAREL-1",
+      "units": 2,
+      "price_paise": 180405,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-APPAREL-2",
+      "units": 0,
+      "price_paise": 219900,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 161405,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-APPAREL-4",
+      "units": 3,
+      "price_paise": 134910,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-APPAREL-5",
+      "units": 2,
+      "price_paise": 189905,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 104895,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-APPAREL-8",
+      "units": 2,
+      "price_paise": 71910,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 0,
+      "price_paise": 10915500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 2,
+      "price_paise": 3030500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 2961000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 3,
+      "price_paise": 2089905,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 9,
+      "price_paise": 116910,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 1,
+      "price_paise": 3324050,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 2,
+      "price_paise": 699500,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 1,
+      "price_paise": 949905,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PHARMA-1",
+      "units": 0,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PHARMA-2",
+      "units": 2,
+      "price_paise": 28350,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PHARMA-3",
+      "units": 0,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PHARMA-4",
+      "units": 5,
+      "price_paise": 31350,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PHARMA-5",
+      "units": 0,
+      "price_paise": 83250,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PHARMA-6",
+      "units": 3,
+      "price_paise": 61200,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PHARMA-7",
+      "units": 5,
+      "price_paise": 9025,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-18",
+      "sku": "DEMO-PHARMA-8",
+      "units": 1,
+      "price_paise": 51775,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 32,
+      "price_paise": 5800,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 181,
+      "price_paise": 2565,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 47,
+      "price_paise": 5000,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 43,
+      "price_paise": 3000,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 12,
+      "price_paise": 17100,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 33,
+      "price_paise": 4725,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 17,
+      "price_paise": 11400,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 32,
+      "price_paise": 4750,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-APPAREL-1",
+      "units": 2,
+      "price_paise": 180405,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-APPAREL-2",
+      "units": 1,
+      "price_paise": 208905,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 161405,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-APPAREL-4",
+      "units": 0,
+      "price_paise": 157395,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-APPAREL-5",
+      "units": 1,
+      "price_paise": 209895,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 89910,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-APPAREL-7",
+      "units": 0,
+      "price_paise": 94395,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-APPAREL-8",
+      "units": 5,
+      "price_paise": 71910,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 89900,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 1,
+      "price_paise": 10341000,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 1,
+      "price_paise": 3190000,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 3290000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 0,
+      "price_paise": 2089905,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 3,
+      "price_paise": 136395,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 1,
+      "price_paise": 3499000,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 4,
+      "price_paise": 629550,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 2,
+      "price_paise": 999900,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PHARMA-1",
+      "units": 0,
+      "price_paise": 617405,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PHARMA-2",
+      "units": 4,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PHARMA-3",
+      "units": 2,
+      "price_paise": 24500,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PHARMA-4",
+      "units": 5,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PHARMA-5",
+      "units": 2,
+      "price_paise": 83250,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PHARMA-6",
+      "units": 1,
+      "price_paise": 61200,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PHARMA-7",
+      "units": 2,
+      "price_paise": 8550,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-19",
+      "sku": "DEMO-PHARMA-8",
+      "units": 1,
+      "price_paise": 49050,
+      "cost_paise": 44000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PERISHABLE-1",
+      "units": 4,
+      "price_paise": 5220,
+      "cost_paise": 4600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PERISHABLE-2",
+      "units": 102,
+      "price_paise": 2430,
+      "cost_paise": 2400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PERISHABLE-3",
+      "units": 23,
+      "price_paise": 4750,
+      "cost_paise": 3600,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PERISHABLE-4",
+      "units": 59,
+      "price_paise": 2700,
+      "cost_paise": 1800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PERISHABLE-5",
+      "units": 0,
+      "price_paise": 18000,
+      "cost_paise": 13500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PERISHABLE-6",
+      "units": 11,
+      "price_paise": 4500,
+      "cost_paise": 3400,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PERISHABLE-7",
+      "units": 16,
+      "price_paise": 12600,
+      "cost_paise": 8500,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PERISHABLE-8",
+      "units": 6,
+      "price_paise": 4750,
+      "cost_paise": 3800,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-APPAREL-1",
+      "units": 0,
+      "price_paise": 170910,
+      "cost_paise": 80000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-APPAREL-2",
+      "units": 3,
+      "price_paise": 197910,
+      "cost_paise": 95000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-APPAREL-3",
+      "units": 0,
+      "price_paise": 169900,
+      "cost_paise": 72000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-APPAREL-4",
+      "units": 1,
+      "price_paise": 157395,
+      "cost_paise": 65000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-APPAREL-5",
+      "units": 1,
+      "price_paise": 199900,
+      "cost_paise": 85000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-APPAREL-6",
+      "units": 0,
+      "price_paise": 94905,
+      "cost_paise": 42000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-APPAREL-7",
+      "units": 2,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-APPAREL-8",
+      "units": 0,
+      "price_paise": 83895,
+      "cost_paise": 31000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-APPAREL-POLO-M",
+      "units": 0,
+      "price_paise": 85405,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-APPAREL-POLO-L",
+      "units": 0,
+      "price_paise": 80910,
+      "cost_paise": 38000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-ELECTRONICS-1",
+      "units": 2,
+      "price_paise": 12064500,
+      "cost_paise": 9200000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-ELECTRONICS-2",
+      "units": 1,
+      "price_paise": 3349500,
+      "cost_paise": 2800000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-ELECTRONICS-3",
+      "units": 0,
+      "price_paise": 2961000,
+      "cost_paise": 2550000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-ELECTRONICS-4",
+      "units": 0,
+      "price_paise": 2089905,
+      "cost_paise": 1820000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-ELECTRONICS-5",
+      "units": 9,
+      "price_paise": 136395,
+      "cost_paise": 75000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-ELECTRONICS-6",
+      "units": 0,
+      "price_paise": 3149100,
+      "cost_paise": 2900000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-ELECTRONICS-7",
+      "units": 1,
+      "price_paise": 734475,
+      "cost_paise": 520000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-ELECTRONICS-8",
+      "units": 0,
+      "price_paise": 999900,
+      "cost_paise": 780000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PHARMA-1",
+      "units": 1,
+      "price_paise": 649900,
+      "cost_paise": 510000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PHARMA-2",
+      "units": 5,
+      "price_paise": 31500,
+      "cost_paise": 21000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PHARMA-3",
+      "units": 1,
+      "price_paise": 23275,
+      "cost_paise": 19000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PHARMA-4",
+      "units": 0,
+      "price_paise": 33000,
+      "cost_paise": 28000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PHARMA-5",
+      "units": 1,
+      "price_paise": 92500,
+      "cost_paise": 78000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PHARMA-6",
+      "units": 2,
+      "price_paise": 64600,
+      "cost_paise": 58000,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PHARMA-7",
+      "units": 0,
+      "price_paise": 9500,
+      "cost_paise": 7200,
+      "synthetic": true
+    },
+    {
+      "date": "2026-11-20",
+      "sku": "DEMO-PHARMA-8",
+      "units": 0,
+      "price_paise": 51775,
+      "cost_paise": 44000,
+      "synthetic": true
+    }
+  ]
+}

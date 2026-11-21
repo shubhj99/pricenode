@@ -1,0 +1,5 @@
+data/*.sqlite*
+backups/
+node_modules/
+release/
+test-artifacts/

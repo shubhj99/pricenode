@@ -1,0 +1,7 @@
+sku,item_name,category,stock,hourly_velocity,base_price,mrp,cost,target_velocity,exp_hours,style_id,size,received_at,season_end_at,lifecycle,competitor_price,batch,price_ceiling,sale_status,pricing_mode
+EXAMPLE-MILK,Toned Milk 500ml,perishable,50,2,30,32,24,2,36,,,,,,,,,saleable,dynamic
+EXAMPLE-POLO-XXL,Black Polo XXL,apparel,18,0.02,899,1499,380,0.04,,POLO-BLACK,XXL,,,,,,,saleable,dynamic
+EXAMPLE-POLO-M,Black Polo M,apparel,0,0.04,899,1499,380,0.04,,POLO-BLACK,M,,,,,,,saleable,dynamic
+EXAMPLE-POLO-L,Black Polo L,apparel,0,0.04,899,1499,380,0.04,,POLO-BLACK,L,,,,,,,saleable,dynamic
+EXAMPLE-HEADPHONES,Wireless Headphones,electronics,12,0.05,4999,6999,3200,0.08,,,,,,previous,4700,,,saleable,dynamic
+EXAMPLE-OTC,OTC Wellness Sample,pharma,30,0.1,315,390,210,0.1,720,,,,,,,SAMPLE-BATCH,390,saleable,dynamic

@@ -1,0 +1,34 @@
+.execution-card { margin-bottom: 14px }
+.execution-label {
+  color: #325344;
+  font-weight: 600;
+  font-size: .8rem;
+}
+.execution-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+  padding: 0;
+  list-style: none;
+}
+.execution-steps li { border-top: 1px solid var(--line); padding-top: 10px }
+.execution-steps strong, .execution-steps span { display: block }
+.execution-steps span { margin-top: 4px; color: var(--muted); overflow-wrap: anywhere }
+.execution-scope {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.execution-details { margin: 8px 0 0 }
+.execution-details summary { color: #2d513f; font-weight: 600; cursor: pointer }
+.execution-details p { max-width: 74ch }
+.recovery { border-block: 1px solid var(--line); padding: 12px 0; margin-bottom: 12px }
+.workspace-badge[data-workspace="live"] { color: #6a3918; background: #fff0df; border-color: #d5ae83 }
+.expiry-attention { color: #775023; font-weight: 600 }
+#import-issues { max-height: min(14rem, 35vh); overflow: auto; padding-left: 1.6rem; overflow-wrap: anywhere }
+#import-issues li + li { margin-top: 4px }
+#import-dialog #import-error:empty { display: none }
+@media (max-width: 920px) {
+  .execution-steps { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
