@@ -16,3 +16,23 @@ export function targetPrice({basePaise, baselinePerHour, seasonality, elasticity
   while(low<high){const mid=low+Math.ceil((high-low)/2);if(meets(demand(mid)))low=mid;else high=mid-1;}
   return {status:'target_reachable',pricePaise:low,expectedUnits:demand(low),targetUnits};
 }
+export function contributionPrice({basePaise,normalUnits,elasticity,stock,costPaise,minPaise,maxPaise,expiryLoss=false}){
+  if(![basePaise,costPaise,minPaise,maxPaise].every(Number.isSafeInteger)||basePaise<=0||costPaise<0||minPaise<=0||minPaise>maxPaise||
+      !Number.isFinite(normalUnits)||normalUnits<=0||!Number.isFinite(elasticity)||elasticity>=0||!Number.isFinite(stock)||stock<=0)
+    throw new RangeError('Invalid bounded contribution scenario');
+  const saturation=basePaise*Math.pow(stock/normalUnits,1/elasticity);
+  const optimum=elasticity<-1&&!expiryLoss?costPaise*elasticity/(elasticity+1):null;
+  const candidates=new Set([minPaise,maxPaise]);
+  for(const point of [saturation,optimum])if(Number.isFinite(point)){
+    for(const value of [Math.floor(point),Math.ceil(point)])
+      if(value>=minPaise&&value<=maxPaise)candidates.add(value);
+  }
+  let best;
+  for(const pricePaise of candidates){
+    const expectedUnits=Math.min(stock,normalUnits*Math.pow(pricePaise/basePaise,elasticity));
+    const contributionPaise=expectedUnits*(pricePaise-costPaise)-(expiryLoss?(stock-expectedUnits)*costPaise:0);
+    if(!best||contributionPaise>best.contributionPaise||contributionPaise===best.contributionPaise&&pricePaise>best.pricePaise)
+      best={status:'contribution_optimum',pricePaise,expectedUnits,contributionPaise};
+  }
+  return best;
+}

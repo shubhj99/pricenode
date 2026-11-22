@@ -38,8 +38,8 @@ function rulesOf(rules) {
     return {variable:r.variable,threshold:r.threshold,markdown:r.markdown,category:r.category};
   });
 }
-function historyOf(rows, selected, known, today, start) {
-  if(!Array.isArray(rows)||rows.length>5000) fail('History must contain up to 5,000 daily SKU observations.');
+function historyOf(rows, selected, known, today, start, pos) {
+  if(!Array.isArray(rows)||rows.length>(pos?15500:5000)) fail('History must contain up to 5,000 daily SKU observations.');
   const seen=new Set(),groups=new Map();
   let unknown=0;
   for(const row of rows) {
@@ -52,9 +52,10 @@ function historyOf(rows, selected, known, today, start) {
     if(!known.has(row.sku)){unknown++;continue;}
     if(!selected.has(row.sku)||row.date<start) continue;
     if(!groups.has(row.date)) groups.set(row.date,{units:0,revenue_paise:0,contribution_paise:0,known_cost:true,observed_skus:0});
-    const day=groups.get(row.date),revenue=Math.round(row.units*row.price_paise);
+    const day=groups.get(row.date),revenue=pos?row.revenue_paise:Math.round(row.units*row.price_paise);
     day.units+=row.units;day.revenue_paise=addPaise(day.revenue_paise,revenue);day.observed_skus++;
-    if(row.cost_paise==null&&row.units>0)day.known_cost=false;
+    if(pos&&row.cogs_paise!=null)day.contribution_paise=addPaise(day.contribution_paise,revenue-row.cogs_paise);
+    else if(row.cost_paise==null&&row.units>0)day.known_cost=false;
     else day.contribution_paise=addPaise(day.contribution_paise,revenue-Math.round(row.units*(row.cost_paise??0)));
   }
   return {groups,unknown};
@@ -82,9 +83,10 @@ function quote(p, original, config, rules, at, updates) {
   if(discount) price=Math.min(price,Math.floor(p.base_paise*(100-discount)/100));
   const downOnly=['perishable','pharma'].includes(p.category);
   const salvage=p.category==='perishable'&&config.salvage&&expiry!=null&&expiry<=24;
-  const floor=p.category==='pharma'?p.cost_paise:salvage?Math.ceil(p.cost_paise*40/100):Math.ceil(p.cost_paise*(100+config.floorPct)/100);
-  const ceiling=Math.min(p.mrp_paise,downOnly?Math.min(p.current_paise,p.base_paise,p.price_ceiling_paise??Infinity):Math.floor(p.base_paise*(100+config.upliftPct)/100),
-    p.category==='electronics'&&p.competitor_paise&&p.competitor_paise>=floor?p.competitor_paise:Infinity);
+  const scenarioFloor=p.category==='pharma'?p.cost_paise:salvage?Math.ceil(p.cost_paise*40/100):Math.ceil(p.cost_paise*(100+config.floorPct)/100);
+  const ceiling=Math.min(original.ceiling_paise??Infinity,p.mrp_paise,downOnly?Math.min(p.current_paise,p.base_paise,p.price_ceiling_paise??Infinity):Math.floor(p.base_paise*(100+config.upliftPct)/100),
+    p.category==='electronics'&&p.competitor_paise&&p.competitor_paise>=scenarioFloor?p.competitor_paise:Infinity);
+  const floor=original.floor_paise===undefined?scenarioFloor:config.salvage?original.floor_paise:Math.max(original.floor_paise,p.cost_paise);
   const min=Math.ceil(Math.max(1,floor)/config.stepPaise)*config.stepPaise,max=Math.floor(ceiling/config.stepPaise)*config.stepPaise;
   if(min>max || (discount>0 && min>p.current_paise)) return {price:p.current_paise,reason:'No ladder price inside allowed floor and ceiling',status:'Held'};
   price=Math.max(min,Math.min(max,Math.floor(price/config.stepPaise)*config.stepPaise));
@@ -95,7 +97,7 @@ function quote(p, original, config, rules, at, updates) {
   const reason=discount?'Matched '+matches.map(r=>ruleInputs[r.variable].label+' '+ruleInputs[r.variable].operator+' '+r.threshold).join(', ')+' Ã‚Â· '+discount+'% maximum markdown before limits':original.reason;
   return {price,reason,status:gates?'Approval threshold met':'Within thresholds'};
 }
-export function simulateStrategy(products, input, context={}, approvals=[], now=new Date()) {
+export function simulateStrategy(products, input, context={}, approvals=[], now=new Date(), observed=false) {
   const config=configOf(input.config), rules=rulesOf(input.rules??[]);
   const category=input.category??'all',sku=input.sku??'';
   if(!(category==='all'||Object.hasOwn(categories,category))||typeof sku!=='string'||sku.length>64) fail('Invalid scenario scope.');
@@ -104,7 +106,7 @@ export function simulateStrategy(products, input, context={}, approvals=[], now=
   const today=calendarParts(now).date;
   const midnight=Date.parse(today+'T00:00Z')-IST;
   const dateAt=offset=>calendarParts(new Date(midnight+offset*DAY)).date;
-  const history=historyOf(input.history??[],new Set(scope.map(p=>p.sku)),new Set(products.map(p=>p.sku)),today,dateAt(-30));
+  const history=historyOf(input.history??[],new Set(scope.map(p=>p.sku)),new Set(products.map(p=>p.sku)),today,dateAt(-30),observed);
   const actual=Array.from({length:31},(_,i)=>{
     const date=dateAt(i-30),point=history.groups.get(date);
     return {date,units:point?.units??null,revenue_paise:point?.revenue_paise??null,contribution_paise:point?.known_cost?point.contribution_paise:null,observed_skus:point?.observed_skus??0};
@@ -120,20 +122,30 @@ export function simulateStrategy(products, input, context={}, approvals=[], now=
     let inventory=products.map(p=>({...p}));
     const ids=new Set(scope.map(p=>p.sku));
     const series=[];
+    const simulatedUpdates=new Map();
     for(let day=1;day<=config.days;day++){
       const date=dateAt(day),at=new Date(midnight+day*DAY+config.openHour*HOUR);
       const totals={date,units:0,revenue_paise:0,contribution_paise:0,remaining_units:0,expired_units:0,changes:0};
       const weights=Array.from({length:config.sellingHours},(_,h)=>seasonalityAt(context.profile,new Date(+at+h*HOUR)).factor);
+      const prefix=context.policy09&&context.profile?.enabled?[0]:null;
+      if(prefix)for(let m=0;m<config.sellingHours*60;m++)
+        prefix.push(prefix[m]+seasonalityAt(context.profile,new Date(+at+m*60000)).factor);
+      const exactHours=expiry=>{
+        const duration=Math.max(0,Math.min(config.sellingHours,expiry));
+        if(!prefix)return duration;
+        const span=duration*60,i=Math.floor(span),fraction=span-i;
+        return (prefix[i]+(fraction?(prefix[i+1]-prefix[i])*fraction:0))/60;
+      };
       inventory=inventory.map(p=>{
         if(!ids.has(p.sku)) return p;
-        const live=recommend(p,at,inventory,context);
+        const live=recommend(p,at,inventory,context.policy09?{...context,updates:simulatedUpdates}:context);
         const result=useRules?quote(p,live,config,rules,at,0):{price:live.price_paise??p.current_paise};
         const price=result.price;
         const saleable={...p,current_paise:price};
         let units=0;
-        if(p.stock>0&&price>0&&!saleBlock(saleable,at)){
+        if(p.stock>0&&price>0&&!p.lot_hold&&!saleBlock(saleable,at)){
           const expiry=p.expires_at?(Date.parse(p.expires_at)-at)/HOUR:Infinity;
-          const weightedHours=weights.reduce((sum,w,h)=>sum+w*Math.max(0,Math.min(1,expiry-h)),0);
+          const weightedHours=context.policy09?exactHours(expiry):weights.reduce((sum,w,h)=>sum+w*Math.max(0,Math.min(1,expiry-h)),0);
           units=Math.min(p.stock,weightedHours*p.velocity*config.demandPct/100*Math.pow(price/p.base_paise,config.elasticity));
         }
         const stock=p.stock-units,revenue=Math.round(units*price);
@@ -141,12 +153,12 @@ export function simulateStrategy(products, input, context={}, approvals=[], now=
         totals.contribution_paise=addPaise(totals.contribution_paise,revenue-Math.round(units*p.cost_paise));
         const expired=p.expires_at&&Date.parse(p.expires_at)<=+at+config.sellingHours*HOUR;
         totals.remaining_units+=expired?0:stock;totals.expired_units+=expired?stock:0;
-        if(price!==p.current_paise)totals.changes++;
+        if(price!==p.current_paise){totals.changes++;simulatedUpdates.set(p.sku,{count:0,last:at.toISOString()});}
         return {...saleable,stock:expired?0:stock};
       });
       series.push(totals);
     }
     return series;
   }
-  return {today,as_of:now.toISOString(),scope_count:scope.length,history_source:input.history_source==='synthetic'?'synthetic':'uploaded',unknown_history_rows:history.unknown,config,rules,actual,current,baseline:project(false),scenario:project(true)};
+  return {today,as_of:now.toISOString(),scope_count:scope.length,history_source:observed?'observed_pos':input.history_source==='synthetic'?'synthetic':'uploaded',unknown_history_rows:history.unknown,config,rules,actual,current,baseline:project(false),scenario:project(true)};
 }

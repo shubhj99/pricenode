@@ -146,6 +146,11 @@ function advice(p,observed,products,context){
   const hold=saleBlock(p)|| (q.blocked?q.reason:null);
   if(hold)return {recommended_paise:null,reason:hold};
   if(q.plan)return {recommended_paise:q.price_paise,reason:'Approved calendar plan takes priority over the market price.'};
+  if(context.policy09){
+    if(observed<q.floor_paise)return {recommended_paise:q.price_paise,reason:'Offer is below the active guardrail floor.'};
+    if(q.price_paise===p.current_paise&&/cooldown|budget/.test(q.reason))return {recommended_paise:q.price_paise,reason:q.reason};
+    return {recommended_paise:Math.min(q.price_paise,observed),reason:'Observed offer compared within current guardrails.'};
+  }
   if(q.price_paise<=observed)return {recommended_paise:q.price_paise,reason:'The store policy price is already at or below the public offer.'};
   const floor=p.category==='pharma'?p.cost_paise:Math.ceil(p.cost_paise*108/10000)*100;
   if(observed<floor)return {recommended_paise:q.price_paise,reason:'Competitor price is below the margin floor. Retain the policy recommendation.'};

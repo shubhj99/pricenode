@@ -19,6 +19,7 @@ function notify(text,error=false){$('#message').textContent=text;$('#message').c
 async function request(path,body,timeout=15000){
   const response=await fetch(path,{...(body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}),signal:AbortSignal.timeout(timeout)});
   let data;try{data=await response.json();}catch{throw Error('The server returned an unreadable response.');}
+  if(response.status===401&&location.pathname!=='/login')location.replace('/login');
   if(!response.ok)throw Object.assign(Error(data.error||'Request failed'),{status:response.status,code:data.code,issues:data.issues});
   return data;
 }
@@ -26,6 +27,7 @@ function showWorkspace(){
   const badge=$('#workspace-mode'), help=$('#workspace-help');
   const demo=state.workspace==='demo', live=state.workspace==='live';
   badge.dataset.workspace=state.workspace;
+  if(state.user)$('#evaluate').textContent='Evaluate & send for approval';
   badge.firstChild.nodeValue=demo?'DEMO WORKSPACE':live?'LIVE STORE · INTERNAL TEST':'LOCAL BROWSER WORKSPACE';
   help.textContent=demo?'Sample data in the separate Demo database. Use it to practice the workflow.':
     live?'Store data saved locally in a separate database. Use the PriceNode menu to switch workspaces.':
@@ -35,7 +37,7 @@ function showWorkspace(){
   $('#samples-open').hidden=live;
 }
 async function refresh(){
-  state=await request('/api/state');showWorkspace();render();
+  state=await request('/api/state');if(state.user)document.body.dataset.role=state.user.role;showWorkspace();render();
   document.dispatchEvent(new Event('pricenode:refresh'));
   $('#saved').textContent='Local data refreshed · '+new Date().toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'});
 }
@@ -57,7 +59,7 @@ async function mutate(path,body,success){
   }
 }
 const empty=(title,text,action='')=>`<div class="empty"><h3>${title}</h3><p>${text}</p>${action}</div>`;
-function events(rows){return rows.length?rows.map(e=>`<div class="event"><div><strong>${esc(e.action)}</strong><p>${esc(e.detail)}</p></div><time datetime="${esc(e.at)}">${esc(date(e.at))}</time></div>`).join(''):empty('Your decision trail starts here','Inventory updates and price decisions will appear here.');}
+function events(rows){return rows.length?rows.map(e=>`<div class="event"><div><strong>${esc(e.action)}</strong><p>${esc(e.detail)}</p></div><time datetime="${esc(e.at)}">${esc(e.timestamp_ist||date(e.at))}${e.actor_username?'<small>'+esc(e.actor_username)+'</small>':''}</time></div>`).join(''):empty('Your decision trail starts here','Inventory updates and price decisions will appear here.');}
 const filter=$('#category-filter');
 const segments=$('#category-segments');
 for(const option of filter.options){
@@ -94,6 +96,7 @@ function renderMetrics(products,pending,value,approved){
   ];
   $('#metrics').innerHTML=metrics.map(([title,amount,caption,kind])=>`<div class="metric ${kind}"><span class="label">${title}</span><strong>${amount}</strong><small>${caption}</small>${kind?`<progress class="decision-mix${mix?'':' empty-mix'}" max="${Math.max(1,mix)}" value="${approved}" aria-label="${approved} approved, ${pending.length} awaiting review"></progress>`:''}</div>`).join('');
 }
+let selectedProposalId;
 function render(){
   const products=state.products.filter(inCategory),proposals=state.proposals.filter(inCategory),pending=proposals.filter(p=>p.status==='pending'),checks=state.checks.filter(inCategory);
   const value=products.reduce((a,p)=>a+p.stock*p.cost_paise,0),approved=proposals.filter(p=>p.status==='approved').length;
@@ -110,18 +113,26 @@ function render(){
   $('#recent').innerHTML=events(state.audit.slice(0,4));$('#audit').innerHTML=events(state.audit);
   $('#policy-list').innerHTML=Object.entries(state.categories).map(([key,c])=>`<div class="policy-row"><strong>${esc(c.label)}</strong><div><p>${esc(c.description)}</p><small>${esc(categoryDescriptions[key])}</small></div></div>`).join('')+'<p class="muted">Pricing conflicts appear as holds. Review entered ceilings and references with the retailer before using a price.</p>';
   renderProducts();
-  $('#proposals').innerHTML=proposals.length?proposals.map(p=>`<article class="recommendation"><div><h3>${esc(p.name)} <span class="status ${p.status==='pending'?'pending':''}">${esc(p.status==='approved'?'Approved · intended price saved':p.status==='pending'?'Pending approval':p.status)}</span></h3><p>${esc(p.sku)} · ${esc(label(p.category))} · ${esc(date(p.created_at))} · ${esc(p.policy_version)}</p><div class="price-change"><del>${priceHTML(p.old_paise)}</del> &nbsp;→&nbsp; ${priceHTML(p.new_paise)}</div><p>${esc(p.reason)}</p>${p.note?`<p>Decision note: ${esc(p.note)}</p>`:''}</div>${p.status==='pending'?`<div class="actions"><button data-decision="reject" data-id="${esc(p.id)}">Reject</button><button class="primary" data-decision="approve" data-id="${esc(p.id)}">Approve price</button></div>`:''}</article>`).join(''):empty('No recommendations in this category','Add inventory, then evaluate all prices. Products on hold or already at the rule price will not create recommendations.');
+  const manager=state.user?.role==='manager';
+  const selected=proposals.find(p=>p.id===selectedProposalId)??proposals.find(p=>p.status==='pending')??proposals[0];
+  const visible=manager&&selected?[selected]:proposals;
+  const details=visible.length?visible.map(p=>`<article class="recommendation"><div><h3>${esc(p.name)} <span class="status ${p.status==='pending'?'pending':''}">${esc(p.status==='approved'?'Approved · intended price saved':p.status==='pending'?'Pending approval':p.status)}</span></h3><p>${esc(p.sku)} · ${esc(label(p.category))} · ${esc(date(p.created_at))} · ${esc(p.policy_version)}</p><div class="price-change"><del>${priceHTML(p.old_paise)}</del> &nbsp;→&nbsp; ${priceHTML(p.new_paise)}</div><p>${esc(p.reason)}</p>${p.submit_note?'<p>Submitted · '+esc(p.submit_note)+'</p>':''}${p.counter_note?'<p>Counter · '+esc(p.counter_note)+'</p>':''}${p.note?`<p>Decision note: ${esc(p.note)}</p>`:''}</div>${p.status==='pending'&&(!state.user||state.user.role==='manager')?`<div class="actions"><button data-math="${esc(p.id)}">Price detail</button>${state.user?'<button data-decision="counter" data-id="'+esc(p.id)+'">Counter</button>':''}<button data-decision="reject" data-id="${esc(p.id)}">Reject</button><button class="primary" data-decision="approve" data-id="${esc(p.id)}">Approve price</button></div>`:''}</article>`).join(''):empty('No recommendations in this category','Add inventory, then evaluate all prices. Products on hold or already at the rule price will not create recommendations.');
+  const inbox=$('#proposals');
+  if(manager&&selected){
+    const queue=proposals.map(p=>`<button type="button" data-proposal="${esc(p.id)}" aria-pressed="${p.id===selected.id}"><strong>${esc(p.name)}</strong><small>${esc(p.status)} · ${priceHTML(p.new_paise)}</small></button>`).join('');
+    inbox.innerHTML=`<div class="approval-inbox"><div class="approval-queue" role="group" aria-label="Price proposals">${queue}</div><div>${details}</div></div>`;
+  }else inbox.innerHTML=details;
   document.querySelectorAll('a[href^="/api/export"]').forEach(a=>a.href='/api/export'+(selection()==='all'?'':'?category='+encodeURIComponent(selection())));
 }
 function renderExportScope(products){
   const skus=new Set(products.map(p=>p.sku));
-  const totals={eligible:0,expired:0,restricted:0,invalid:0,zero_stock:0};
+  const totals={eligible:0,expired:0,restricted:0,invalid:0,zero_stock:0,unapproved:0};
   for(const entry of state.export_scope){
     if(skus.has(entry.sku))totals[entry.exclusion??'eligible']++;
   }
   const scope=selection()==='all'?'All categories':label(selection());
   $('#execution-scope').textContent=scope+' · '+totals.eligible+' eligible saved prices · Excluded '+totals.expired+' expired, '
-    +totals.restricted+' restricted, '+totals.invalid+' invalid and '+totals.zero_stock+' out of stock. Counts reflect the last workspace refresh.';
+    +totals.restricted+' restricted, '+totals.invalid+' invalid and '+totals.zero_stock+' out of stock'+(state.user?', '+(totals.unapproved||0)+' awaiting eligible approval':'')+'.';
 }
 function expiryStatus(product,now){
   const ms=Date.parse(product.expires_at)-now;
@@ -136,10 +147,11 @@ function renderProducts(){
   $('#products').innerHTML=rows.length?rows.map(p=>{
     const holds=state.checks.filter(c=>c.sku===p.sku),detail=p.category==='apparel'?[p.style_id,p.size].filter(Boolean).join(' · '):p.category==='electronics'?p.lifecycle:p.batch?'Batch '+p.batch:'';
     const risk=expiryStatus(p,now);
-    return `<tr><td><strong>${esc(p.name)}</strong><small>${esc(p.sku)}${detail?' · '+esc(detail):''}</small></td><td><span class="status">${esc(label(p.category))}</span>${holds.map(h=>`<small class="error">${esc(h.reason)}</small>`).join('')}</td><td class="numeric">${p.stock}</td><td class="numeric">${priceHTML(p.current_paise)}</td><td class="numeric">${priceHTML(p.mrp_paise)}</td><td>${esc(date(p.expires_at))}${risk?'<small class="expiry-attention">'+esc(risk)+'</small>':''}</td><td><button class="text-button" data-edit="${esc(p.sku)}" aria-label="Edit ${esc(p.name)} ${esc(p.sku)}">Edit →</button></td></tr>`;
+    return `<tr><td><strong>${esc(p.name)}</strong><small>${esc(p.sku)}${detail?' · '+esc(detail):''}</small></td><td><span class="status">${esc(label(p.category))}</span>${holds.map(h=>`<small class="error">${esc(h.reason)}</small>`).join('')}</td><td class="numeric">${p.stock}</td><td class="numeric">${priceHTML(p.current_paise)}</td><td class="numeric">${priceHTML(p.mrp_paise)}</td><td>${esc(date(p.expires_at))}${risk?'<small class="expiry-attention">'+esc(risk)+'</small>':''}</td><td>${p.lots?.length?'<button class="text-button" data-lots="'+esc(p.sku)+'">Lots</button>':''}<button class="text-button" data-edit="${esc(p.sku)}" aria-label="Edit ${esc(p.name)} ${esc(p.sku)}">Edit →</button></td></tr>`;
   }).join(''):'<tr><td colspan="7">No products found in this category. Add a product, import CSV or load category samples.</td></tr>';
 }
 function view(name){
+  document.dispatchEvent(new CustomEvent('pricenode:view',{detail:name}));
   const labels={planner:['Price planner','Plan the right price, at the right time.','Calendar windows, seasonal demand assumptions and reproducible scenarios.'],analytics:['Analytics','Understand every pricing decision.','Inventory signals, policy exposure and manager decision activity.'],overview:['Overview','A clearer view of every category.','Manage perishables, apparel, electronics and pharma from one workspace.'],inventory:['Inventory','One product master. Every category.','Category-specific inputs, saved alongside your stock and prices.'],decisions:['Price decisions','Every price has a reason.','Review category policies before approving a saved store price.'],activity:['Activity log','A record you can come back to.','Store-wide inventory changes and decisions, saved with timestamps.']};
   if(!labels[name])return;document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!==name);
   document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.view===name);if(b.dataset.view===name)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
@@ -155,7 +167,9 @@ function openProduct(sku){
   const form=$('#product-form');form.reset();const p=state.products.find(x=>x.sku===sku);
   $('#form-title').textContent=p?'Edit product':'Add product';form.elements.sku.readOnly=!!p;
   form.elements.category.value=selection()==='all'?'perishable':selection();
-  if(p)for(const [key,value]of Object.entries(p)){const input=form.elements.namedItem(key);if(!input)continue;if(key.endsWith('_paise'))input.value=value==null?'':value/100;else if(key.endsWith('_at'))input.value=value?new Date(Date.parse(value)-new Date(value).getTimezoneOffset()*60000).toISOString().slice(0,16):'';else input.value=value??'';}
+  const primary=p?.lots?.find(l=>l.primary_lot);
+  const formData=primary?{...p,stock:primary.stock_units,cost_paise:primary.cost_paise,expires_at:primary.expires_at_ist}:p;
+  if(formData)for(const [key,value]of Object.entries(formData)){const input=form.elements.namedItem(key);if(!input)continue;if(key.endsWith('_paise'))input.value=value==null?'':value/100;else if(key.endsWith('_at'))input.value=value?new Date(Date.parse(value)-new Date(value).getTimezoneOffset()*60000).toISOString().slice(0,16):'';else input.value=value??'';}
   categoryFields();$('#form-error').textContent='';$('#product-dialog').showModal();
 }
 function openSamples(){$('#sample-error').textContent='';$('#sample-category').value=['all','general'].includes(selection())?'apparel':selection();$('#samples-dialog').showModal();}
@@ -170,8 +184,21 @@ document.addEventListener('click',async e=>{
   if(button.id==='import-open'){clearImportReport();$('#import-dialog').showModal();}
   if(['samples-open','samples-empty'].includes(button.id))openSamples();
   if(button.id==='sample-add')try{const category=$('#sample-category').value;await mutate('/api/sample',{category},`${label(category)} sample records added. Evaluate all prices to explore recommendations.`);chooseCategory(category);$('#samples-dialog').close();}catch(e){$('#sample-error').textContent=e.message;}
+  if(button.id==='evaluate'&&state.user){$('#submit-form').reset();$('#submit-status').textContent='';$('#submit-dialog').showModal();return;}
   if(button.id==='evaluate')try{await mutate('/api/evaluate',{},'All categories evaluated. Review recommendations and policy holds.');view('decisions');}catch{}
-  if(button.dataset.decision){decision={id:button.dataset.id,action:button.dataset.decision};const p=state.proposals.find(p=>p.id===decision.id);$('#decision-title').textContent=decision.action==='approve'?'Approve price change':'Reject recommendation';$('#decision-summary').textContent=`${label(p.category)} · ${p.name}: ${money(p.old_paise)} → ${money(p.new_paise)}`;$('#decision-note').value='';$('#decision-error').textContent='';$('#decision-submit').textContent=decision.action==='approve'?'Approve & save price':'Reject recommendation';$('#decision-dialog').showModal();}
+  if(button.dataset.proposal){selectedProposalId=button.dataset.proposal;render();[...$('#proposals').querySelectorAll('[data-proposal]')].find(item=>item.dataset.proposal===selectedProposalId)?.focus();}
+  if(button.dataset.math){
+    try{
+      const q=await request('/api/proposal/details?id='+encodeURIComponent(button.dataset.math));
+      const parts=['Allowed '+money(q.floor_paise)+' to '+money(q.ceiling_paise),
+        'Unit gross contribution '+money(q.old_margin_paise)+' to '+money(q.new_margin_paise),
+        q.corridor_status,q.diagnostics];
+      button.closest('article').querySelector('[data-math-result]')?.remove();
+      const p=document.createElement('p');p.dataset.mathResult='';p.textContent=parts.join(' · ');
+      button.closest('article').append(p);
+    }catch(error){notify(error.message,true);}
+  }
+  if(button.dataset.decision){decision={id:button.dataset.id,action:button.dataset.decision};const p=state.proposals.find(p=>p.id===decision.id);$('#decision-title').textContent=decision.action==='approve'?'Approve price change':decision.action==='counter'?'Counter-propose price':'Reject recommendation';$('#decision-summary').textContent=`${label(p.category)} · ${p.name}: ${money(p.old_paise)} → ${money(p.new_paise)}`;$('#counter-label').hidden=decision.action!=='counter';$('#counter-paise').required=decision.action==='counter';$('#counter-paise').value=p.new_paise;$('#decision-note').value='';$('#decision-error').textContent='';$('#decision-submit').textContent=decision.action==='approve'?'Approve & save price':decision.action==='counter'?'Save counter-proposal':'Reject recommendation';$('#decision-dialog').showModal();}
 });
 $('#category-filter').addEventListener('change',render);$('#product-category').addEventListener('change',categoryFields);$('#search').addEventListener('input',renderProducts);
 $('#product-form').addEventListener('submit',async e=>{
@@ -180,13 +207,23 @@ $('#product-form').addEventListener('submit',async e=>{
   for(const key of ['expires_at','received_at','season_end_at'])if(key in fields)p[key]=fields[key]?new Date(fields[key]).toISOString():null;
   try{await mutate('/api/products',p,'Product saved. Re-evaluate all prices to refresh recommendations.');$('#product-dialog').close();}catch(e){$('#form-error').textContent=e.message;}
 });
-$('#decision-form').addEventListener('submit',async e=>{e.preventDefault();try{await mutate('/api/decide',{...decision,note:$('#decision-note').value},decision.action==='approve'?'Approved and saved as the intended price. Use the CSV for manual execution.':'Recommendation rejected. The intended price is unchanged.');$('#decision-dialog').close();}catch(e){$('#decision-error').textContent=e.message;}});
-function parseCsv(text){
+$('#decision-form').addEventListener('submit',async e=>{e.preventDefault();try{await mutate('/api/decide',{...decision,note:$('#decision-note').value,...(decision.action==='counter'?{price_paise:$('#counter-paise').valueAsNumber}:{})},decision.action==='approve'?'Approved and saved as the intended price. Use the CSV for manual execution.':decision.action==='counter'?'Counter-proposal saved for approval.':'Recommendation rejected. The intended price is unchanged.');$('#decision-dialog').close();}catch(e){$('#decision-error').textContent=e.message;}});
+$('#submit-form').onsubmit=async e=>{
+  e.preventDefault();
+  try{await mutate('/api/evaluate',{note:e.target.elements.note.value},'Recommendations sent to the Manager inbox.');
+    $('#submit-dialog').close();view('decisions');}
+  catch(error){$('#submit-status').textContent=error.message;}
+};
+function readCsvTable(text){
   text=text.replace(/^\ufeff/,'');let rows=[],row=[],field='',quoted=false;
   for(let i=0;i<text.length;i++){const c=text[i];if(quoted){if(c==='"'){if(text[i+1]==='"'){field+='"';i++;}else quoted=false;}else field+=c;}else if(c==='"'){if(field)throw Error('Unexpected quote in CSV');quoted=true;}else if(c===','){row.push(field);field='';}else if(c==='\r'||c==='\n'){if(c==='\r'&&text[i+1]==='\n')i++;row.push(field);rows.push(row);row=[];field='';}else field+=c;}
   if(quoted)throw Error('Unclosed quoted field in CSV');if(field||row.length){row.push(field);rows.push(row);}rows=rows.filter(r=>r.some(c=>c.trim()));
-  if(rows.length<2)throw Error('CSV must contain a header and at least one product');
+  if(rows.length<2)throw Error('CSV must contain a header and at least one row');
   const head=rows.shift().map(s=>s.trim().toLowerCase());if(new Set(head).size!==head.length)throw Error('Duplicate CSV column names');
+  return {head,rows};
+}
+function parseCsv(text){
+  const {head,rows}=readCsvTable(text);
   for(const c of ['sku','item_name','stock','hourly_velocity','base_price','mrp','cost'])if(!head.includes(c))throw Error('Missing column: '+c);
   const products=[],issues=[],importTime=Date.now();
   rows.forEach((row,i)=>{

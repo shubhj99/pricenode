@@ -1,14 +1,14 @@
 {
-  "name":"pricenode-pilot","productName":"PriceNode Internal","private":true,"version":"0.8.1",
-  "description":"PriceNode multi-category pricing and manager analytics — unsigned internal test",
+  "name":"pricenode-pilot","productName":"PriceNode Internal","private":true,"version":"0.9.1",
+  "description":"PriceNode multi-category pricing and manager analytics â€” unsigned internal test",
   "author":"PriceNode","license":"UNLICENSED","type":"module","main":"desktop/main.mjs",
-  "scripts":{"start":"node server.mjs","desktop":"electron .","make":"electron-builder --win nsis --x64 --publish never","test":"node --test tests.mjs category-tests.mjs analytics-tests.mjs planning-tests.mjs synthetic-tests.mjs zkong-tests.mjs calibration-tests.mjs target-price-tests.mjs strategy-tests.mjs demo-data-tests.mjs market-tests.mjs execution-tests.mjs"},
+  "scripts":{"start":"node server.mjs","desktop":"electron .","make":"electron-builder --win nsis --x64 --publish never","test":"node --test tests.mjs category-tests.mjs analytics-tests.mjs planning-tests.mjs synthetic-tests.mjs zkong-tests.mjs calibration-tests.mjs target-price-tests.mjs strategy-tests.mjs demo-data-tests.mjs market-tests.mjs execution-tests.mjs pilot-tests.mjs release09-tests.mjs"},
   "engines":{"node":">=24"},
   "devDependencies":{"electron":"45.2.3","electron-builder":"26.18.0"},
   "build":{
     "appId":"in.pricenode.internal","asar":true,"directories":{"output":"release"},
     "electronDist":"node_modules/electron/dist",
-    "files":["desktop/**","public/**","server.mjs","engine.mjs","market.mjs","demo-data.mjs","policies.mjs","analytics.mjs","calendar.mjs","planning-store.mjs","synthetic.mjs","zkong.mjs","hardware-preview.mjs","strategy.mjs","calibration.mjs","target-price.mjs","example-import.csv","package.json"],
+    "files":["desktop/**","public/**","server.mjs","auth.mjs","lots.mjs","pricing09.mjs","count-demand.mjs","governance.mjs","recovery09.mjs","executive-report.mjs","pos-ledger.mjs","backup-workspace.mjs","engine.mjs","market.mjs","demo-data.mjs","policies.mjs","analytics.mjs","calendar.mjs","planning-store.mjs","synthetic.mjs","zkong.mjs","hardware-preview.mjs","strategy.mjs","calibration.mjs","target-price.mjs","example-import.csv","package.json"],
     "win":{"target":["nsis"],"signAndEditExecutable":false},
     "artifactName":"PriceNode-Internal-Setup-${version}-${arch}.${ext}",
     "nsis":{"oneClick":false,"perMachine":false,"allowToChangeInstallationDirectory":true,"createDesktopShortcut":true,"createStartMenuShortcut":true,"deleteAppDataOnUninstall":false},

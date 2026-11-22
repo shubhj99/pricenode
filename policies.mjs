@@ -1,3 +1,4 @@
+import {pilotVersion,corridor,rule09} from './pricing09.mjs';
 import {recommend as coreRecommend, sectorSamples} from './engine.mjs';
 import {seasonalityAt,selectPlan} from './calendar.mjs';
 
@@ -20,7 +21,12 @@ export function saleBlock(p,now=new Date()){
   }
   return null;
 }
+export function hardCostFloor(p,now){
+  const critical=categoryOf(p)==='perishable'&&p.expires_at&&Date.parse(p.expires_at)>+now&&Date.parse(p.expires_at)-now<=86400000;
+  return critical?Math.min(p.mrp_paise,Math.ceil(p.cost_paise*40/10000)*100):p.cost_paise;
+}
 export function recommend(p,now=new Date(),products=[],context={}){
+  if(context.policy09)return pilotRecommend(p,now,products,context);
   const seasonal=seasonalityAt(context.profile,now),selected=selectPlan(context.plans||[],p,now),original=p;
   const plan=selected.plan;
   const planning_context={seasonality_version:context.profile?.version??0,factor:seasonal.factor,plan_id:plan?.id??null,plan_version:plan?.version??null};
@@ -78,9 +84,30 @@ export function recommend(p,now=new Date(),products=[],context={}){
     if(candidate<lower||candidate>upper)return blocked(`Plan "${plan.name}" price violates category floor/cap or only-down restriction; manual correction required`);
     price=candidate;reasons.push(`Approved calendar plan "${plan.name}": ${plan.adjustment_pct}% of base, priority ${plan.priority}`);
   }
+  const minimum=category==='perishable'?Math.min(p.mrp_paise,
+    Date.parse(p.expires_at)-now<=86400000?hardCostFloor(p,now):modelFloor):p.cost_paise;
+  if(price<minimum)return blocked('Price below the applicable floor: correct the saved or base price before evaluation');
   const scenarioUnits=Math.min(p.stock,original.velocity*seasonal.factor*Math.pow(price/p.base_paise,context.profile?.elasticity??-1.5));
   return {...q,price_paise:price,reason:reasons.join('; '),category,policy_version:policyVersion,signals,broken_size_run:broken,
     seasonality:seasonal,plan,planning_context,scenario:{expected_units_next_hour:scenarioUnits,assumed_elasticity:context.profile?.elasticity??-1.5,calibrated:false}};
+}
+function pilotRecommend(p,now,products,context){
+  const seasonal=seasonalityAt(context.profile,now),selected=selectPlan(context.plans||[],p,now);
+  const plan=selected.plan;
+  const {hours,...bounds}=corridor(p,now,context.policy09);
+  const planning_context={guardrail_revision:context.policy09.revision,seasonality_version:context.profile?.version??0,
+    factor:seasonal.factor,plan_id:plan?.id??null,plan_version:plan?.version??null};
+  const shared={category:p.category,policy_version:pilotVersion,seasonality:seasonal,plan,planning_context,...bounds};
+  const hold=reason=>({...shared,blocked:true,price_paise:null,reason});
+  if(selected.conflict.length)return hold('Conflicting equal-priority plans');
+  if(p.lot_hold)return hold('Separate expired or restricted lots from sale and reconcile stock.');
+  const restricted=saleBlock(p,now);
+  if(restricted&&!restricted.startsWith('Saved price exceeds entered pharma ceiling'))return hold(restricted);
+  if(p.pricing_mode==='manual'||!p.stock||p.category==='perishable'&&!p.expires_at)return hold('Price held by inventory policy');
+  const q=rule09(p,now,products,{settings:context.policy09,factor:seasonal.factor,plan,updates:context.updates},{hours,...bounds});
+  if(q.price===null)return hold(q.reason);
+  return {...shared,price_paise:q.price,reason:q.reason,blocked:false,scenario:{expected_units_next_hour:Math.min(p.stock,
+    p.velocity*seasonal.factor*Math.pow(q.price/p.base_paise,context.profile?.elasticity??-1.5)),calibrated:false}};
 }
 export function demoProducts(category,now=new Date()){
   const key={perishable:'fresh',apparel:'apparel',electronics:'elec',pharma:'pharm'}[category];

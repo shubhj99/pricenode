@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in · PriceNode</title><link rel="stylesheet" href="/pilot09.css"><script src="/login.js" defer></script>
+<main class="sign-in"><p class="sign-brand">PriceNode</p><h1 id="sign-title">Sign in to your store</h1>
+<p id="sign-mode" class="sign-muted"></p>
+<div id="demo-pick" hidden><p>Choose a Demo role and enter the shared password <code>123456</code>.</p>
+<div class="demo-role-list">
+<button type="button" data-role="operator" data-username="operator@demo"><strong>Operator</strong><small>operator@demo · Stock, proposals and manual checks</small></button>
+<button type="button" data-role="manager" data-username="manager@demo"><strong>Manager</strong><small>manager@demo · Approvals, policy and recovery</small></button>
+<button type="button" data-role="executive" data-username="exec@demo"><strong>Executive</strong><small>exec@demo · Read-only analytics and reports</small></button>
+</div></div>
+<form id="sign-form" hidden>
+<label id="name-label" hidden>Display name<input name="display_name" maxlength="100"></label>
+<label>Username<input name="username" required autocomplete="username" maxlength="64"></label>
+<label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+<p class="sign-muted" id="password-help" hidden>Use at least 12 characters with letters and numbers.</p>
+<button id="sign-submit" type="submit">Sign in</button></form>
+<p id="sign-status" role="status"></p>
+<p class="sign-muted">Switch between Demo and Live Store from the PriceNode menu.</p>
+</main></html>

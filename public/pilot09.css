@@ -1,0 +1,64 @@
+:root { --canvas:#f7f7f5; --ink:#0f172a; --line:#e5e7eb; --green:#0f766e; }
+body { background:#f7f7f5; color:#0f172a; font-variant-numeric:tabular-nums; }
+.card,.metric,.category-card { box-shadow:none; border-color:#e5e7eb; }
+button,input,select,textarea { font-variant-numeric:tabular-nums; }
+#role-tools { display:flex; gap:8px; flex-wrap:wrap; align-items:center; min-width:0; }
+#role-tools[hidden] { display:none; }
+#role-tools button { padding:4px 8px; font-size:.77rem; }
+#demo-switch { position:relative; }
+#demo-switch div { position:absolute; z-index:4; background:white; padding:6px; border:1px solid #e5e7eb; }
+.pilot-admin details { border-block-start:1px solid #e5e7eb; padding:12px 0; }
+.pilot-admin textarea { display:block; width:100%; }
+body[data-role=executive] #evaluate,
+body[data-role=executive] #add-product,
+body[data-role=executive] #import-open,
+body[data-role=executive] #samples-open,
+body[data-role=executive] #samples-empty,
+body[data-role=executive] #start-inventory,
+body[data-role=executive] a[href^="/api/export"],
+body[data-role=executive] [data-edit],
+body[data-role=executive] [data-lots],
+body[data-role=executive] #handoff-form,
+body[data-role=executive] #plan-form,
+body[data-role=executive] #plan-reset,
+body[data-role=executive] [data-plan-edit],
+body[data-role=executive] .market-head,
+body[data-role=executive] #mc-scan,
+body[data-role=executive] .market-examples,
+body[data-role=executive] #zkong-preview-form,
+body[data-role=executive] article:has(#pos-import) details:has(#pos-import),
+body:is([data-role=executive],[data-role=operator]) [data-plan-action],
+body:is([data-role=executive],[data-role=operator]) #seasonality-form,
+body:is([data-role=executive],[data-role=operator]) .seasonality-simple,
+body:is([data-role=executive],[data-role=operator]) #activity a[href="/api/backup"],
+body:is([data-role=executive],[data-role=operator]) #activity .recovery {display:none;}
+.sign-in { max-width:420px; background:white; margin:10vh auto; padding:32px; border:1px solid #e5e7eb; border-radius:10px; font:16px/1.5 system-ui,sans-serif; }
+.sign-in h1 { font-size:1.8rem; line-height:1.12; }
+.sign-brand { color:#0f766e; font-weight:700; }
+.sign-muted { color:#475569; }
+.sign-in label { display:block; margin:9px 0; }
+.sign-in label[hidden] {display:none;}
+.sign-in input { display:block; width:100%; box-sizing:border-box; padding:8px; }
+.sign-in button { padding:8px 12px; background:#0f766e; color:white; border:0; border-radius:5px; margin:3px 0; cursor:pointer; }
+.sign-in :focus-visible { outline:2px solid #0f766e; outline-offset:3px; }
+@media (prefers-reduced-motion:no-preference) {
+ button,.button { transition:background-color 180ms cubic-bezier(.2,0,0,1),border-color 180ms cubic-bezier(.2,0,0,1); }
+ .view:not([hidden]) { animation:pn-view 180ms cubic-bezier(.2,0,0,1); }
+ @keyframes pn-view { from { opacity:.85; transform:translateY(2px); } to { opacity:1;transform:translateY(0); } }
+}
+@media(max-width:700px) {
+ .sign-in { margin:10vh 16px; padding:22px; }
+ #actor-label { font-size:.74rem; }
+ #role-tools { gap:3px; }
+}
+.approval-inbox { display:grid; grid-template-columns:minmax(165px,1fr) minmax(0,2fr); gap:18px; }
+.approval-queue { display:grid; align-content:start; gap:4px; max-height:450px; overflow:auto; }
+.approval-queue button { padding:8px 10px; text-align:left; background:white; overflow-wrap:anywhere; }
+.approval-queue button[aria-pressed=true] { border-color:#0f766e; background:#edf7f4; }
+.approval-queue button small { display:block; font-size:.74rem; margin-top:3px; color:#475569; }
+.approval-inbox .recommendation { flex-wrap:wrap; }
+@media(max-width:700px) { .approval-inbox {grid-template-columns:minmax(0,1fr);} .approval-queue {max-height:190px;} }
+.demo-role-list { display:grid; gap:7px; margin-bottom:15px; }
+.sign-in .demo-role-list button { text-align:left; margin:0; background:#fff; color:#0f172a; border:1px solid #cbd5e1; }
+.sign-in .demo-role-list small { display:block; margin-top:2px; color:#475569; }
+.sign-in .demo-role-list button[aria-pressed=true] { border-color:#0f766e; background:#edf7f4; }

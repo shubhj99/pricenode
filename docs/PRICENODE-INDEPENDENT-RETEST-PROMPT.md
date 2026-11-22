@@ -1,5 +1,7 @@
 Act as an independent retail pricing software evaluator. Reassess PriceNode 0.8.1 for a single-store retailer pilot. Your audience is the CEO. Treat the attached capability note and any prior assessment as inputs to check. Cite the build, source, test report or observation behind every material finding.
 
+Use https://github.com/shubhj99/pricenode as the source reference. It is a private repository. Prefer the pinned 0.8.1 tree at https://github.com/shubhj99/pricenode/tree/84cafc499588ce92b0e129cb07217a155e476893 over the moving main branch. Use your authorized GitHub connector or an authenticated checkout if available. Local filesystem attachments, installer binaries, databases and smoke reports may be unavailable. If GitHub access fails, report the blocker and continue with the capability note, documented fixtures and any supplied evidence. Deliver the runnable stress-test harness or a fixture-and-assertion specification, and explicitly mark source-dependent and execution-dependent findings pending. Do not ask for passwords or tokens.
+
 First record which version and artifacts you can inspect. If a 0.8.0 review is attached, revisit each material finding and label it resolved, partially addressed, still open, or unverified. Explain which findings changed because the workflow improved and which still require an operational capability or retailer evidence. If the earlier review is unavailable, assess 0.8.1 directly and flag the missing baseline.
 
 Conduct these checks wherever the environment permits.

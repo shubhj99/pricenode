@@ -1,13 +1,21 @@
 import {app,BrowserWindow,Menu,dialog,session} from 'electron';
-import {join} from 'node:path';
-import {mkdirSync,appendFileSync,writeFileSync} from 'node:fs';
+import {join,resolve,sep} from 'node:path';
+import {tmpdir} from 'node:os';
+import {mkdirSync,mkdtempSync,appendFileSync,writeFileSync} from 'node:fs';
 import {randomBytes} from 'node:crypto';
 import {createApp,createStore} from '../server.mjs';
 
 const smoke=process.argv.includes('--smoke-test');
 if(smoke)app.disableHardwareAcceleration();
 const custom=process.argv.find(x=>x.startsWith('--test-data-dir='));
-if(custom&&(smoke||!app.isPackaged)){mkdirSync(custom.slice('--test-data-dir='.length),{recursive:true});app.setPath('userData',custom.slice('--test-data-dir='.length));}
+if(smoke||custom&&!app.isPackaged){
+  const normal=resolve(app.getPath('userData')).toLowerCase();
+  const target=custom?resolve(custom.slice('--test-data-dir='.length)):mkdtempSync(join(tmpdir(),'pn-smoke-'));
+  const normalized=target.toLowerCase();
+  if(smoke&&(normalized===normal||normalized.startsWith(normal+sep)))throw Error('Smoke-test data must be outside the active PriceNode workspace.');
+  mkdirSync(target,{recursive:true});
+  app.setPath('userData',target);
+}
 const locked=app.requestSingleInstanceLock();
 if(!locked)app.quit();
 let window,server,store,closing=false;
@@ -22,10 +30,10 @@ if(locked)app.whenReady().then(async()=>{
     const choice=smoke?0:(await dialog.showMessageBox({type:'question',title:'PriceNode · internal test',message:'Choose your workspace',detail:'Demo contains synthetic data. Live Store opens your separate local retailer database. Price changes are applied manually in the store.',buttons:['Demo workspace','Live Store','Cancel'],defaultId:0,cancelId:2})).response;
     if(choice===2){app.quit();return;}
     const mode=choice===0?'demo':'live';
-    store=createStore(join(dataDir,mode,'store.sqlite'),{live:mode==='live',demo:mode==='demo'});
-    if(mode==='demo'){const empty=!store.all().length;store.seedDemo();if(empty)store.evaluate();}
+    store=createStore(join(dataDir,mode,'store.sqlite'),{live:mode==='live',demo:mode==='demo',pilot:true});
+    if(mode==='demo'){const empty=!store.all().length;store.seedDemo();if(empty)store.evaluate('Synthetic demo opening inventory');}
     const token=randomBytes(32).toString('hex');
-    server=createApp(store,0,{token,live:mode==='live',workspace:mode});
+    server=createApp(store,0,{token,live:mode==='live',workspace:mode,recoveryRoot:join(dataDir,'recovery',mode)});
     await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve);});
     const origin=`http://127.0.0.1:${server.address().port}`;
     const partition='pricenode-'+mode;
@@ -34,7 +42,7 @@ if(locked)app.whenReady().then(async()=>{
     desktopSession.webRequest.onBeforeSendHeaders((details,callback)=>{if(new URL(details.url).origin===origin)details.requestHeaders['X-PriceNode-Token']=token;callback({requestHeaders:details.requestHeaders});});
     desktopSession.webRequest.onBeforeRequest((details,callback)=>callback({cancel:new URL(details.url).origin!==origin&&!details.url.startsWith('devtools:')}));
     desktopSession.on('will-download',(_event,item)=>{item.setSaveDialogOptions({title:'Save PriceNode export',defaultPath:join(app.getPath('downloads'),item.getFilename())});});
-    Menu.setApplicationMenu(Menu.buildFromTemplate([{label:'PriceNode',submenu:[{label:'Switch workspace',click:()=>{app.relaunch();app.quit();}},{label:'About this internal build',click:()=>dialog.showMessageBox(window,{message:'PriceNode '+app.getVersion()+' · '+mode.toUpperCase(),detail:'Unsigned internal test. Store data: '+join(dataDir,mode)+'\nActual sales and POS integration are not connected.'})},{type:'separator'},{role:'quit'}]},{label:'Edit',submenu:[{role:'undo'},{role:'redo'},{type:'separator'},{role:'cut'},{role:'copy'},{role:'paste'},{role:'selectAll'}]},{label:'View',submenu:[{role:'reload'},{role:'resetZoom'},{role:'zoomIn'},{role:'zoomOut'},{role:'togglefullscreen'}]}]));
+    Menu.setApplicationMenu(Menu.buildFromTemplate([{label:'PriceNode',submenu:[{label:'Switch workspace',click:()=>{app.relaunch();app.quit();}},{label:'About this internal build',click:()=>dialog.showMessageBox(window,{message:'PriceNode '+app.getVersion()+' · '+mode.toUpperCase(),detail:'Unsigned internal test. Store data: '+join(dataDir,mode)+'\nObserved POS CSV is supported in Live Store. Device execution remains manual.'})},{type:'separator'},{role:'quit'}]},{label:'Edit',submenu:[{role:'undo'},{role:'redo'},{type:'separator'},{role:'cut'},{role:'copy'},{role:'paste'},{role:'selectAll'}]},{label:'View',submenu:[{role:'reload'},{role:'resetZoom'},{role:'zoomIn'},{role:'zoomOut'},{role:'togglefullscreen'}]}]));
     window=new BrowserWindow({width:1440,height:1000,minWidth:840,minHeight:640,show:!smoke,title:`PriceNode · ${mode==='demo'?'DEMO':'LIVE STORE'} · Internal test`,webPreferences:{partition,backgroundThrottling:!smoke,nodeIntegration:false,contextIsolation:true,sandbox:true,webSecurity:true}});
     window.on('page-title-updated',e=>e.preventDefault());
     window.webContents.setWindowOpenHandler(({url})=>{if(url===origin+'/original-demo.html')window.loadURL(url);return {action:'deny'};});
@@ -47,6 +55,52 @@ if(locked)app.whenReady().then(async()=>{
       // Internal build validation runs in an isolated test-data directory, never a store database.
       const response=await fetch(origin+'/api/state');if(response.status!==403)throw Error('Unauthenticated desktop API was accessible');
       const headers={'X-PriceNode-Token':token,'Content-Type':'application/json'};
+      const unauthenticated=await fetch(origin+'/api/state',{headers});
+      if(unauthenticated.status!==401)throw Error('Desktop role session required');
+      const switchRole=async(role,selector)=>{
+        const timeout=Date.now()+15000;
+        let result=false;
+        while(!result&&Date.now()<timeout){
+          result=await window.webContents.executeJavaScript('!!document.querySelector('+JSON.stringify(selector)+')');
+          if(!result)await new Promise(r=>setTimeout(r,100));
+        }
+        if(!result)throw Error('Role control unavailable for '+role);
+        const navigation=new Promise(resolve=>window.webContents.once('did-finish-load',resolve));
+        await window.webContents.executeJavaScript('document.querySelector('+JSON.stringify(selector)+').click(); void 0;');
+        let timer;
+        try{await Promise.race([navigation,new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('Role switch timed out')),15000);})]);}
+        finally{clearTimeout(timer);}
+      };
+      const sessionCookie=async()=>{
+        const cookies=await desktopSession.cookies.get({url:origin+'/api/state',name:'pn_session'});
+        if(!cookies[0]?.httpOnly)throw Error('Expected HttpOnly workspace cookie');
+        return 'pn_session='+cookies[0].value;
+      };
+      const checkRole=async role=>{
+        headers.Cookie=await sessionCookie();
+        const profile=await(await fetch(origin+'/api/auth',{headers})).json();
+        if(profile.user?.role!==role)throw Error('Role switch returned incorrect role');
+      };
+      await window.webContents.executeJavaScript(`(async()=>{
+        const deadline=Date.now()+10000;
+        while(document.querySelector('#demo-pick').hidden&&Date.now()<deadline)await new Promise(r=>setTimeout(r,50));
+        const button=document.querySelector('#demo-pick [data-role=operator]');
+        button.click();
+        const form=document.querySelector('#sign-form');
+        if(form.hidden||form.elements.username.value!=='operator@demo')throw Error('Demo credential picker unavailable');
+        form.elements.password.value='123456';
+      })()`);
+      await switchRole('operator','#sign-submit');
+      await checkRole('operator');
+      const operatorDenied=await fetch(origin+'/api/decide',{method:'POST',headers,body:'{}'});
+      if(operatorDenied.status!==403)throw Error('Operator approval was not denied');
+      await switchRole('executive','#demo-switch [data-role=executive]');
+      await checkRole('executive');
+      const executiveDenied=await fetch(origin+'/api/export',{headers});
+      if(executiveDenied.status!==403)throw Error('Executive operational export was not denied');
+      await switchRole('manager','#demo-switch [data-role=manager]');
+      await checkRole('manager');
+
       const analytics=await(await fetch(origin+'/api/analytics',{headers})).json();
       if(analytics.scopes.all.sku_count<500)throw Error('Unexpected isolated demo product count');
       const planning=await(await fetch(origin+'/api/planning',{headers})).json();
@@ -166,7 +220,7 @@ if(locked)app.whenReady().then(async()=>{
       }
       const isolation=await window.webContents.executeJavaScript("typeof require === 'undefined' && typeof process === 'undefined'");
       if(!isolation)throw Error('Renderer has Node access');
-      const result={ok:true,electron:process.versions.electron,node:process.versions.node,sqlite:process.versions.sqlite,sku_count:analytics.scopes.all.sku_count,renderer_isolated:isolation,api_requires_token:true,calendar_preview_rows:preview.rows.length,layout_checks:layoutChecks,strategy_comparison_rendered:strategyRendered,market_states:marketStates,synthetic_rows:synthetic.observations.length,live_hardware_execution:false,userData:dataDir,packaged:app.isPackaged};
+      const result={ok:true,electron:process.versions.electron,node:process.versions.node,sqlite:process.versions.sqlite,sku_count:analytics.scopes.all.sku_count,renderer_isolated:isolation,api_requires_token:true,role_switching:true,calendar_preview_rows:preview.rows.length,layout_checks:layoutChecks,strategy_comparison_rendered:strategyRendered,market_states:marketStates,synthetic_rows:synthetic.observations.length,live_hardware_execution:false,userData:dataDir,packaged:app.isPackaged};
       writeFileSync(join(dataDir,'smoke-result.json'),JSON.stringify(result,null,2));
       log('Smoke test passed');app.quit();
     }

@@ -204,3 +204,33 @@ It never applies the result automatically. See docs/CALIBRATION.md for required
 fields, eligibility gates, research links and limitations. The fixture
 sample-data/calibration-example.json is mathematically generated test data,
 not real retailer evidence; its SKU CAL must exist in the workspace to quote.
+
+## PriceNode 0.8.2 pilot workflows
+
+### Observed sales and stock
+
+In Live Store, import inventory first. Open **Analytics → Store sales and baseline → Import POS and closing stock CSV**. Convert the retailer export to one row per SKU and completed IST date using this header.
+
+```csv
+sku,date,units,revenue_paise,closing_stock
+ITEM-1,2026-11-20,3,29700,12
+```
+
+Use nonnegative integer values. Revenue is the retailer’s approved realized revenue measure in paise. Confirm the retailer's tax and returns convention before comparing periods. Signed returns and fractional units require an agreed transformation before import. Closing stock is optional, represents end-of-day inventory, and does not update pricing inventory. Split large files by date into batches of up to 5,000 rows, also subject to the request limit. Fix rejected rows and retry the full file. A corrected export replaces matching SKU-date rows. Repeating an identical file leaves the ledger and audit trail unchanged.
+
+The current and preceding equal-length periods use the same current category scope. Include zero-sales rows for tracked SKUs. Row coverage appears with each period. The app suppresses a difference when either period has incomplete SKU-day coverage, including when catalog membership changed. Revenue and unit differences describe the two periods. The app neither attributes them to pricing nor estimates realized margin or waste from this ledger.
+
+### SQLite recovery
+
+The JSON snapshot is for inspection. To include the POS ledger, market observations, synthetic history, and all other workspace tables, make a verified SQLite copy. Use the source checkout with Node.js 24 or later. Find the workspace folder under **PriceNode → About this internal build**.
+
+```powershell
+node backup-workspace.mjs "<workspace>\store.sqlite" "<new-backup-folder>"
+node backup-workspace.mjs "<new-backup-folder>\store.sqlite" "<new-recovery-folder>"
+```
+
+Choose a new destination directory each time. The tool uses the SQLite backup API and checks database integrity and foreign-key consistency. It does not overwrite existing folders. Keep Demo and Live Store copies labeled separately. To rehearse recovery, open the copy in an isolated staging workspace and check inventory, approvals, history and the market log. For operational recovery, fully quit PriceNode, retain the original workspace directory including any WAL files, and place the verified copy in a fresh workspace directory of the matching mode. Keep the preserved directory until reconciliation is complete. Copy the complete workspace before any downgrade because older releases do not expose observed POS history.
+
+## PriceNode 0.9.0
+
+See [the 0.9.0 capability and operations note](docs/PRODUCT-CAPABILITIES-0.9.md) for current roles, POS schema, lots, export, pricing and verified staging recovery. The earlier sections describe historical releases. Generate the retailer PPTX and PDF with `python docs/retailer/build-retailer-docs.py` using python-pptx and reportlab.

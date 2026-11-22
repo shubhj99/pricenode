@@ -142,9 +142,17 @@
     get('mc-feedback').hidden=!title;
     get('mc-feedback').dataset.status=status;
     get('mc-offer').hidden=true;
+    get('mc-countdown')?.remove();
     get('mc-scan-status').replaceChildren(make('strong',title));
     if(message)get('mc-scan-status').append(make('span',message));
   }
+  function updateCountdown(){
+    const label=get('mc-countdown');
+    if(!label||!lastResult)return;
+    const seconds=Math.max(0,Math.ceil((Date.parse(lastResult.expires_at)-Date.now())/1000));
+    label.textContent='Advice expires in '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+  }
+  setInterval(updateCountdown,1000);
   function showResult(){
     if(!lastResult)return;
     const q=lastResult,status=quoteState(q);
@@ -160,6 +168,7 @@
       return pair;
     }));
     get('mc-offer').hidden=false;
+    if(status==='current'){const n=document.createElement('p');n.id='mc-countdown';n.className='muted';get('mc-offer').after(n);updateCountdown();}
   }
   function renderQuotes(){
     clearTimeout(expiryTimer);

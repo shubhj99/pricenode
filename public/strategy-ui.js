@@ -98,9 +98,9 @@
   };
   function table(head,rows){return '<table><thead><tr>'+head.map(v=>'<th scope="col">'+esc(v)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';}
   function render(){
-    $('#strategy-history-label').textContent=result.history_source==='synthetic'?'Imported synthetic history':'Imported sales record';
+    $('#strategy-history-label').textContent=result.history_source==='observed_pos'?'Actual/Observed POS':result.history_source==='synthetic'?'Imported synthetic history':'Imported sales record';
     const yesterday=result.actual.at(-2),tomorrow=result.scenario[0],baseline=result.baseline[0];
-    const historySource=yesterday.observed_skus===0?'Missing history':result.history_source==='synthetic'?'Synthetic Demo':'Uploaded sales';
+    const historySource=yesterday.observed_skus===0?'Missing history':result.history_source==='observed_pos'?'Actual/Observed POS':result.history_source==='synthetic'?'Synthetic Demo':'Uploaded sales';
     const inventorySource=state.workspace==='demo'?'Demo inventory snapshot':'Entered/Live';
     const cards=[
       ['t−1 · Yesterday',historySource,yesterday.units==null?'No record':money(yesterday.revenue_paise),`${yesterday.date} · ${yesterday.observed_skus}/${result.scope_count} SKUs recorded`],

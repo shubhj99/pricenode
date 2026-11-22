@@ -2,6 +2,10 @@
 
 Snapshot dated 22 November 2026. The 0.8.1 update is installed on the development PC. PriceNode is an unsigned Windows x64 internal test build for one retail store. A manager can import inventory, generate and review prices, and export intended prices for manual execution. The desktop app bundles Electron and SQLite and stores data locally in separate Demo and Live Store workspaces.
 
+## Source repository for reviewers
+
+The PriceNode 0.8.1 source, tests and synthetic fixtures are available in the private GitHub repository. Use commit `84cafc499588ce92b0e129cb07217a155e476893` as the baseline for a repeatable review. Reviewers need GitHub access through their own account or connector. The installer, workspace databases and local smoke reports are outside the repository. If a report is unavailable, use the recorded result below as supplied evidence and distinguish it from a check you ran yourself. [Private repository](https://github.com/shubhj99/pricenode) · [Pinned source tree](https://github.com/shubhj99/pricenode/tree/84cafc499588ce92b0e129cb07217a155e476893)
+
 ## What changed since 0.8.0
 
 - Price Decisions now shows the handoff from saved intended price to CSV, manual store application, and device status awaiting retailer verification. Export scope counts and CSV eligibility use the same filtering rule. Base or previously saved prices can still appear even when a proposed replacement is pending. Expired, restricted, malformed and zero-stock records are excluded.
